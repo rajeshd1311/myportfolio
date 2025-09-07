@@ -1,10 +1,11 @@
-import { Mail, Linkedin, Twitter, Github } from "lucide-react";
+import { Mail, Linkedin, Twitter, Github, FileText } from "lucide-react";
 
 export default function Footer() {
   const socialLinks = [
     { icon: Linkedin, href: "https://linkedin.com/in/rajesh-dutta", label: "LinkedIn" },
     { icon: Twitter, href: "https://twitter.com/rajesh_dutta", label: "Twitter" },
     { icon: Github, href: "https://github.com/rajesh-dutta", label: "GitHub" },
+    { icon: FileText, href: "https://medium.com/@rajesh-dutta", label: "Medium" },
     { icon: Mail, href: "mailto:rajesh@rajesh-dutta.com", label: "Email" },
   ];
 

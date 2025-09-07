@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Menu, X, Linkedin, Mail } from "lucide-react";
+import { Menu, X, Linkedin, Mail, FileText } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export default function Navigation() {
@@ -41,6 +41,7 @@ export default function Navigation() {
     { href: "#home", label: "Home" },
     { href: "#case-studies", label: "Case Studies" },
     { href: "#projects", label: "Projects" },
+    { href: "#writing", label: "Writing" },
     { href: "#about", label: "About" },
     { href: "#contact", label: "Contact" },
   ];
@@ -98,6 +99,16 @@ export default function Navigation() {
               >
                 <Mail className="w-5 h-5" />
               </a>
+              <a
+                href="https://medium.com/@rajesh-dutta"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-muted-foreground hover:text-accent dark:text-muted-foreground dark:hover:text-accent transition-colors"
+                data-testid="header-medium"
+                aria-label="Medium Profile"
+              >
+                <FileText className="w-5 h-5" />
+              </a>
             </div>
           </div>
 
@@ -120,6 +131,16 @@ export default function Navigation() {
               aria-label="Send Email"
             >
               <Mail className="w-5 h-5" />
+            </a>
+            <a
+              href="https://medium.com/@rajesh-dutta"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted-foreground hover:text-accent dark:text-muted-foreground dark:hover:text-accent transition-colors"
+              data-testid="mobile-header-medium"
+              aria-label="Medium Profile"
+            >
+              <FileText className="w-5 h-5" />
             </a>
             <Button
               variant="ghost"

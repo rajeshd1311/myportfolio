@@ -3,6 +3,7 @@ import HeroSection from "@/components/hero-section";
 import ImpactMetrics from "@/components/impact-metrics";
 import CaseStudies from "@/components/case-studies";
 import PersonalProjects from "@/components/personal-projects";
+import WritingSection from "@/components/writing-section";
 import AboutSection from "@/components/about-section";
 import Testimonials from "@/components/testimonials";
 import ContactSection from "@/components/contact-section";
@@ -44,6 +45,7 @@ export default function Home() {
         <ImpactMetrics />
         <CaseStudies onOpenCaseStudy={setSelectedCaseStudyId} />
         <PersonalProjects />
+        <WritingSection />
         <AboutSection />
         <Testimonials />
         <ContactSection />
