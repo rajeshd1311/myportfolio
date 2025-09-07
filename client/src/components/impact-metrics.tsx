@@ -1,9 +1,9 @@
 export default function ImpactMetrics() {
   const metrics = [
-    { value: "15+", label: "Products Shipped", testId: "products-metric" },
-    { value: "2M+", label: "Active Users", testId: "users-metric" },
-    { value: "$50M+", label: "Revenue Generated", testId: "revenue-metric" },
-    { value: "12", label: "Cross-functional Teams Led", testId: "teams-metric" },
+    { value: "25+", label: "Products Shipped", testId: "products-metric" },
+    { value: "5M+", label: "Active Users", testId: "users-metric" },
+    { value: "$400M+", label: "Revenue Impact", testId: "revenue-metric" },
+    { value: "20+", label: "Cross-functional Teams Led", testId: "teams-metric" },
   ];
 
   return (

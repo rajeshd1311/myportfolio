@@ -22,7 +22,7 @@ export default function HeroSection() {
               <span className="text-gradient block">Transform Industries</span>
             </h1>
             <p className="text-xl text-muted-foreground dark:text-muted-foreground mb-8 leading-relaxed">
-              Product Manager specializing in AI/ML solutions with 6+ years of experience shipping products that scale to millions of users. Expertise in B2B2C platforms, machine learning integration, and data-driven product strategy.
+              Senior Product Manager with 12+ years of experience across FMCG, Fintech, and Healthcare, specializing in building 0–1 products and AI-driven personalization platforms. Currently at Cigna Group, I drive CDP enhancements, personalization initiatives, and AI-native product strategy.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button
@@ -47,12 +47,12 @@ export default function HeroSection() {
             <div className="relative">
               <img 
                 src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=800" 
-                alt="Alex Chen - AI Product Manager" 
+                alt="Rajesh Dutta - Senior Product Manager" 
                 className="rounded-2xl shadow-2xl w-full max-w-md mx-auto object-cover aspect-square"
                 data-testid="hero-image"
               />
               <div className="absolute -bottom-6 -right-6 bg-accent text-accent-foreground dark:bg-accent dark:text-accent-foreground p-4 rounded-xl glass-effect">
-                <div className="text-sm font-semibold" data-testid="experience-years">6+ Years</div>
+                <div className="text-sm font-semibold" data-testid="experience-years">13+ Years</div>
                 <div className="text-xs opacity-90" data-testid="experience-domain">AI/ML Products</div>
               </div>
             </div>

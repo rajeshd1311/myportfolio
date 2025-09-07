@@ -55,10 +55,10 @@ export default function Navigation() {
               className="text-xl font-bold text-foreground dark:text-foreground"
               data-testid="logo-button"
             >
-              Alex Chen
+              Rajesh Dutta
             </button>
             <span className="ml-2 text-sm text-muted-foreground dark:text-muted-foreground">
-              AI Product Manager
+              Senior Product Manager
             </span>
           </div>
           

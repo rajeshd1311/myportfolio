@@ -57,22 +57,22 @@ export default function ContactSection() {
     {
       icon: Mail,
       label: "Email",
-      value: "alex@alexchen-pm.com",
-      href: "mailto:alex@alexchen-pm.com",
+      value: "rajesh@rajesh-dutta.com",
+      href: "mailto:rajesh@rajesh-dutta.com",
       testId: "contact-email",
     },
     {
       icon: Linkedin,
       label: "LinkedIn",
-      value: "linkedin.com/in/alexchen-pm",
-      href: "https://linkedin.com/in/alexchen-pm",
+      value: "linkedin.com/in/rajesh-dutta",
+      href: "https://linkedin.com/in/rajesh-dutta",
       testId: "contact-linkedin",
     },
     {
       icon: Twitter,
       label: "Twitter",
-      value: "@alexchen_pm",
-      href: "https://twitter.com/alexchen_pm",
+      value: "@rajesh_dutta",
+      href: "https://twitter.com/rajesh_dutta",
       testId: "contact-twitter",
     },
     {

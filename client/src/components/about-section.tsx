@@ -15,23 +15,30 @@ export default function AboutSection() {
   const experience = [
     {
       title: "Senior Product Manager",
-      company: "TechCorp AI",
+      company: "The Cigna Group",
       period: "2022 - Present",
-      description: "Leading AI product development for B2B2C financial services platform serving 1M+ users",
+      description: "Driving CDP enhancements, personalization initiatives, and AI-native product strategy for healthcare solutions",
       isActive: true,
     },
     {
       title: "Product Manager",
-      company: "HealthTech Solutions",
+      company: "Crayon Data",
       period: "2020 - 2022",
-      description: "Built AI-powered healthcare recommendation engine deployed across 150+ healthcare providers",
+      description: "Led $400M+ impact AI marketplace, building 0-1 products and AI-driven personalization platforms",
+      isActive: false,
+    },
+    {
+      title: "Product Manager",
+      company: "Fintech Solutions",
+      period: "2016 - 2020",
+      description: "Built innovative fintech products focusing on user experience and scalable platform architecture",
       isActive: false,
     },
     {
       title: "Associate Product Manager",
-      company: "E-Commerce Innovations",
-      period: "2018 - 2020",
-      description: "Developed dynamic pricing algorithms that increased revenue by 18% across 100K+ SKUs",
+      company: "FMCG Company",
+      period: "2012 - 2016",
+      description: "Started career in FMCG, developing consumer products and learning foundational product management skills",
       isActive: false,
     },
   ];
@@ -49,13 +56,13 @@ export default function AboutSection() {
             <h2 className="text-4xl font-bold mb-6 dark:text-foreground">About Me</h2>
             <div className="space-y-4 text-muted-foreground dark:text-muted-foreground leading-relaxed">
               <p>
-                I'm a Product Manager with a deep passion for AI/ML and a track record of building products that scale. With over 6 years of experience, I've led cross-functional teams to ship AI-powered solutions that have generated over $50M in revenue and serve millions of users.
+                I'm a Senior Product Manager with 12+ years of experience across FMCG, Fintech, and Healthcare, specializing in building 0–1 products and AI-driven personalization platforms. Throughout my career, I've led cross-functional teams to ship innovative solutions that drive significant business impact.
               </p>
               <p>
-                My approach combines technical depth with user-centric design. I believe the best AI products are those that solve real problems elegantly, making complex technology feel simple and intuitive to users.
+                Currently at Cigna Group, I drive CDP enhancements, personalization initiatives, and AI-native product strategy. My approach combines deep technical understanding with user-centric design principles to create products that solve real-world problems.
               </p>
               <p>
-                Previously, I've worked at high-growth startups and established enterprises, always focusing on the intersection of AI capability and user needs. I'm particularly passionate about B2B2C platforms where AI can create value for both businesses and their end users.
+                My past successes include leading a $400M+ impact AI marketplace at Crayon Data, where I focused on building scalable platforms that leverage AI to deliver personalized experiences across different industries.
               </p>
             </div>
 

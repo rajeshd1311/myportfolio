@@ -2,10 +2,10 @@ import { Mail, Linkedin, Twitter, Github } from "lucide-react";
 
 export default function Footer() {
   const socialLinks = [
-    { icon: Linkedin, href: "https://linkedin.com/in/alexchen-pm", label: "LinkedIn" },
-    { icon: Twitter, href: "https://twitter.com/alexchen_pm", label: "Twitter" },
-    { icon: Github, href: "https://github.com/alexchen", label: "GitHub" },
-    { icon: Mail, href: "mailto:alex@alexchen-pm.com", label: "Email" },
+    { icon: Linkedin, href: "https://linkedin.com/in/rajesh-dutta", label: "LinkedIn" },
+    { icon: Twitter, href: "https://twitter.com/rajesh_dutta", label: "Twitter" },
+    { icon: Github, href: "https://github.com/rajesh-dutta", label: "GitHub" },
+    { icon: Mail, href: "mailto:rajesh@rajesh-dutta.com", label: "Email" },
   ];
 
   return (
@@ -13,8 +13,8 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row justify-between items-center">
           <div className="flex items-center gap-2 mb-4 md:mb-0">
-            <span className="text-xl font-bold text-foreground dark:text-foreground">Alex Chen</span>
-            <span className="text-muted-foreground dark:text-muted-foreground">AI Product Manager</span>
+            <span className="text-xl font-bold text-foreground dark:text-foreground">Rajesh Dutta</span>
+            <span className="text-muted-foreground dark:text-muted-foreground">Senior Product Manager</span>
           </div>
           
           <div className="flex items-center gap-6">
@@ -38,7 +38,7 @@ export default function Footer() {
         </div>
         
         <div className="mt-8 pt-8 border-t border-border dark:border-border text-center text-muted-foreground dark:text-muted-foreground">
-          <p>&copy; 2024 Alex Chen. All rights reserved. | Built with passion for AI and great products.</p>
+          <p>&copy; 2024 Rajesh Dutta. All rights reserved. | Built with passion for AI and great products.</p>
         </div>
       </div>
     </footer>
