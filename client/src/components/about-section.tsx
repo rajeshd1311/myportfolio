@@ -1,0 +1,125 @@
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Brain, Users, TrendingUp, Rocket, Settings, Handshake, Download } from "lucide-react";
+
+export default function AboutSection() {
+  const coreExpertise = [
+    { icon: Brain, label: "AI/ML Product Strategy" },
+    { icon: Users, label: "Cross-functional Leadership" },
+    { icon: TrendingUp, label: "Data-Driven Decision Making" },
+    { icon: Rocket, label: "Product Launch & Growth" },
+    { icon: Settings, label: "Technical Product Management" },
+    { icon: Handshake, label: "Stakeholder Management" },
+  ];
+
+  const experience = [
+    {
+      title: "Senior Product Manager",
+      company: "TechCorp AI",
+      period: "2022 - Present",
+      description: "Leading AI product development for B2B2C financial services platform serving 1M+ users",
+      isActive: true,
+    },
+    {
+      title: "Product Manager",
+      company: "HealthTech Solutions",
+      period: "2020 - 2022",
+      description: "Built AI-powered healthcare recommendation engine deployed across 150+ healthcare providers",
+      isActive: false,
+    },
+    {
+      title: "Associate Product Manager",
+      company: "E-Commerce Innovations",
+      period: "2018 - 2020",
+      description: "Developed dynamic pricing algorithms that increased revenue by 18% across 100K+ SKUs",
+      isActive: false,
+    },
+  ];
+
+  const handleDownloadResume = () => {
+    // In a real application, this would trigger a download
+    alert("Resume download would be triggered here. Please provide the actual resume file.");
+  };
+
+  return (
+    <section id="about" className="py-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid lg:grid-cols-2 gap-16 items-start">
+          <div className="fade-in stagger-1">
+            <h2 className="text-4xl font-bold mb-6 dark:text-foreground">About Me</h2>
+            <div className="space-y-4 text-muted-foreground dark:text-muted-foreground leading-relaxed">
+              <p>
+                I'm a Product Manager with a deep passion for AI/ML and a track record of building products that scale. With over 6 years of experience, I've led cross-functional teams to ship AI-powered solutions that have generated over $50M in revenue and serve millions of users.
+              </p>
+              <p>
+                My approach combines technical depth with user-centric design. I believe the best AI products are those that solve real problems elegantly, making complex technology feel simple and intuitive to users.
+              </p>
+              <p>
+                Previously, I've worked at high-growth startups and established enterprises, always focusing on the intersection of AI capability and user needs. I'm particularly passionate about B2B2C platforms where AI can create value for both businesses and their end users.
+              </p>
+            </div>
+
+            <div className="mt-8">
+              <h3 className="text-xl font-semibold mb-4 dark:text-foreground">Core Expertise</h3>
+              <div className="grid md:grid-cols-2 gap-4">
+                {coreExpertise.map((item) => {
+                  const IconComponent = item.icon;
+                  return (
+                    <div key={item.label} className="flex items-center gap-2">
+                      <IconComponent className="w-5 h-5 text-accent dark:text-accent" />
+                      <span className="text-foreground dark:text-foreground">{item.label}</span>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="mt-8">
+              <Button
+                onClick={handleDownloadResume}
+                className="inline-flex items-center gap-2 bg-primary text-primary-foreground hover:bg-primary/90 dark:bg-primary dark:text-primary-foreground dark:hover:bg-primary/90"
+                data-testid="download-resume-button"
+              >
+                <Download className="w-4 h-4" />
+                Download Resume
+              </Button>
+            </div>
+          </div>
+
+          <div className="fade-in stagger-2">
+            <Card className="bg-card dark:bg-card border-border dark:border-border">
+              <CardContent className="p-8">
+                <h3 className="text-2xl font-bold mb-6 text-card-foreground dark:text-card-foreground">Experience</h3>
+                <div className="space-y-6">
+                  {experience.map((exp, index) => (
+                    <div 
+                      key={index} 
+                      className={`border-l-2 ${exp.isActive ? 'border-accent' : 'border-muted'} pl-6`}
+                      data-testid={`experience-${index}`}
+                    >
+                      <div className="flex items-center gap-3 mb-2">
+                        <h4 className="font-semibold text-card-foreground dark:text-card-foreground">{exp.title}</h4>
+                        <span className="text-sm text-muted-foreground dark:text-muted-foreground">{exp.period}</span>
+                      </div>
+                      <p className="text-muted-foreground dark:text-muted-foreground mb-2">{exp.company}</p>
+                      <p className="text-sm text-muted-foreground dark:text-muted-foreground">{exp.description}</p>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="mt-8">
+                  <h3 className="text-xl font-semibold mb-4 text-card-foreground dark:text-card-foreground">Education</h3>
+                  <div className="border-l-2 border-accent pl-6" data-testid="education">
+                    <h4 className="font-semibold text-card-foreground dark:text-card-foreground">MBA, Technology Management</h4>
+                    <p className="text-muted-foreground dark:text-muted-foreground">Stanford Graduate School of Business</p>
+                    <p className="text-sm text-muted-foreground dark:text-muted-foreground">2016 - 2018</p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

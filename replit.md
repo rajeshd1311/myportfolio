@@ -1,0 +1,83 @@
+# AI Product Manager Portfolio
+
+## Overview
+
+This is a modern portfolio website for an AI Product Manager built with React, TypeScript, Express, and PostgreSQL. The application showcases professional experience through case studies, personal projects, testimonials, and contact functionality. It features a clean, responsive design using shadcn/ui components and Tailwind CSS.
+
+The portfolio highlights expertise in AI/ML product development, cross-functional leadership, and data-driven decision making across fintech, healthcare, and e-commerce domains.
+
+## User Preferences
+
+Preferred communication style: Simple, everyday language.
+
+## System Architecture
+
+### Frontend Architecture
+- **Framework**: React 18 with TypeScript in SPA (Single Page Application) mode
+- **Routing**: Wouter for lightweight client-side routing
+- **State Management**: TanStack Query (React Query) for server state management
+- **UI Framework**: shadcn/ui components built on Radix UI primitives
+- **Styling**: Tailwind CSS with CSS custom properties for theming
+- **Forms**: React Hook Form with Zod validation
+- **Build Tool**: Vite for fast development and optimized production builds
+
+### Backend Architecture
+- **Runtime**: Node.js with Express.js REST API
+- **Language**: TypeScript with ESM modules
+- **Database Layer**: Drizzle ORM with PostgreSQL
+- **Session Storage**: PostgreSQL-backed sessions using connect-pg-simple
+- **Development**: Hot module replacement via Vite middleware in development
+- **Production**: Static file serving with API routes
+
+### Data Storage
+- **Primary Database**: PostgreSQL with Neon serverless driver
+- **Schema Management**: Drizzle Kit for migrations and schema changes
+- **Tables**: 
+  - `contacts` - Contact form submissions
+  - `case_studies` - Professional case study portfolio items
+  - `personal_projects` - Side projects and experiments
+- **Validation**: Zod schemas for runtime type checking and API validation
+
+### Development vs Production Strategy
+The application uses a dual storage approach:
+- **Development**: In-memory storage with sample data for rapid development
+- **Production**: PostgreSQL database for persistent data storage
+- **Data Structure**: Shared TypeScript interfaces ensure consistency between storage implementations
+
+### Authentication and Authorization
+Currently implements a simple contact form without authentication. The architecture supports future extension to include user authentication and role-based access control for admin features.
+
+## External Dependencies
+
+### Core Framework Dependencies
+- **@tanstack/react-query** - Server state management and caching
+- **wouter** - Lightweight React router
+- **react-hook-form** - Form state management
+- **@hookform/resolvers** - Form validation resolvers
+
+### Database and Validation
+- **drizzle-orm** - Type-safe database ORM
+- **drizzle-kit** - Database migrations and introspection
+- **@neondatabase/serverless** - PostgreSQL serverless driver
+- **drizzle-zod** - Zod integration for Drizzle schemas
+- **zod** - Runtime type validation
+
+### UI and Styling
+- **@radix-ui/react-*** - Accessible UI component primitives
+- **tailwindcss** - Utility-first CSS framework
+- **class-variance-authority** - Component variant management
+- **clsx** - Conditional className utility
+- **lucide-react** - Icon library
+
+### Development Tools
+- **vite** - Build tool and development server
+- **typescript** - Static type checking
+- **@replit/vite-plugin-runtime-error-modal** - Development error overlay
+- **@replit/vite-plugin-cartographer** - Replit-specific development tooling
+
+### Utility Libraries
+- **date-fns** - Date manipulation and formatting
+- **nanoid** - Unique ID generation
+- **embla-carousel-react** - Carousel component functionality
+
+The application is designed to be deployed on Replit with PostgreSQL database provisioning, but can be adapted to other platforms with minimal configuration changes.

@@ -1,0 +1,167 @@
+import { useState } from "react";
+import { useQuery } from "@tanstack/react-query";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { Shield, Heart, ShoppingCart, Bot } from "lucide-react";
+import type { CaseStudy } from "@shared/schema";
+
+interface CaseStudiesProps {
+  onOpenCaseStudy: (id: string) => void;
+}
+
+export default function CaseStudies({ onOpenCaseStudy }: CaseStudiesProps) {
+  const [activeFilter, setActiveFilter] = useState("all");
+
+  const { data: caseStudies = [], isLoading } = useQuery<CaseStudy[]>({
+    queryKey: ["/api/case-studies"],
+  });
+
+  const categories = [
+    { id: "all", label: "All Projects" },
+    { id: "fintech", label: "FinTech" },
+    { id: "healthcare", label: "HealthTech" },
+    { id: "ecommerce", label: "E-Commerce" },
+  ];
+
+  const filteredCaseStudies = activeFilter === "all" 
+    ? caseStudies 
+    : caseStudies.filter(study => study.category === activeFilter);
+
+  const getCategoryIcon = (category: string) => {
+    switch (category) {
+      case "fintech":
+        return <Shield className="w-6 h-6 text-white" />;
+      case "healthcare":
+        return <Heart className="w-6 h-6 text-white" />;
+      case "ecommerce":
+        return <ShoppingCart className="w-6 h-6 text-white" />;
+      default:
+        return <Bot className="w-6 h-6 text-white" />;
+    }
+  };
+
+  const getCategoryGradient = (category: string) => {
+    switch (category) {
+      case "fintech":
+        return "from-blue-500 to-purple-600";
+      case "healthcare":
+        return "from-green-500 to-teal-600";
+      case "ecommerce":
+        return "from-orange-500 to-red-600";
+      default:
+        return "from-purple-500 to-pink-600";
+    }
+  };
+
+  if (isLoading) {
+    return (
+      <section id="case-studies" className="py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center">
+            <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary mx-auto"></div>
+          </div>
+        </div>
+      </section>
+    );
+  }
+
+  return (
+    <section id="case-studies" className="py-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16 fade-in">
+          <h2 className="text-4xl font-bold mb-4 dark:text-foreground">Case Studies</h2>
+          <p className="text-xl text-muted-foreground dark:text-muted-foreground max-w-3xl mx-auto">
+            Deep dives into complex AI product challenges and solutions across different industries
+          </p>
+        </div>
+
+        {/* Filter Tabs */}
+        <div className="flex flex-wrap justify-center gap-4 mb-12 fade-in stagger-1">
+          {categories.map((category) => (
+            <Button
+              key={category.id}
+              onClick={() => setActiveFilter(category.id)}
+              variant={activeFilter === category.id ? "default" : "secondary"}
+              className={activeFilter === category.id 
+                ? "bg-primary text-primary-foreground dark:bg-primary dark:text-primary-foreground" 
+                : "bg-secondary text-secondary-foreground hover:bg-muted dark:bg-secondary dark:text-secondary-foreground dark:hover:bg-muted"
+              }
+              data-testid={`filter-${category.id}`}
+            >
+              {category.label}
+            </Button>
+          ))}
+        </div>
+
+        {/* Case Study Cards */}
+        <div className="grid lg:grid-cols-2 gap-8">
+          {filteredCaseStudies.map((study, index) => (
+            <Card 
+              key={study.id} 
+              className={`card-hover fade-in stagger-${(index % 4) + 2} bg-card dark:bg-card border-border dark:border-border`}
+              data-testid={`case-study-${study.id}`}
+            >
+              <CardContent className="p-8">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className={`w-12 h-12 bg-gradient-to-br ${getCategoryGradient(study.category)} rounded-lg flex items-center justify-center`}>
+                    {getCategoryIcon(study.category)}
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold text-card-foreground dark:text-card-foreground">{study.title}</h3>
+                    <p className="text-muted-foreground dark:text-muted-foreground">{study.company} • {study.category} • {study.timeframe}</p>
+                  </div>
+                </div>
+
+                <div className="mb-6">
+                  <img 
+                    src={study.imageUrl} 
+                    alt={`${study.title} screenshot`}
+                    className="rounded-xl w-full h-48 object-cover"
+                    data-testid={`case-study-image-${study.id}`}
+                  />
+                </div>
+
+                <div className="space-y-4 mb-6">
+                  <div>
+                    <h4 className="font-semibold text-accent dark:text-accent mb-2">Challenge</h4>
+                    <p className="text-muted-foreground dark:text-muted-foreground">{study.challenge}</p>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-accent dark:text-accent mb-2">Solution</h4>
+                    <p className="text-muted-foreground dark:text-muted-foreground">{study.solution}</p>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-accent dark:text-accent mb-2">Impact</h4>
+                    <p className="text-muted-foreground dark:text-muted-foreground">{study.impact}</p>
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap gap-2 mb-6">
+                  {study.technologies.map((tech) => (
+                    <Badge 
+                      key={tech} 
+                      variant="secondary" 
+                      className="bg-muted text-muted-foreground dark:bg-muted dark:text-muted-foreground"
+                      data-testid={`tech-${tech.toLowerCase().replace(/\s+/g, '-')}`}
+                    >
+                      {tech}
+                    </Badge>
+                  ))}
+                </div>
+
+                <Button
+                  onClick={() => onOpenCaseStudy(study.id)}
+                  className="w-full bg-primary text-primary-foreground hover:bg-primary/90 dark:bg-primary dark:text-primary-foreground dark:hover:bg-primary/90"
+                  data-testid={`view-case-study-${study.id}`}
+                >
+                  View Full Case Study
+                </Button>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
