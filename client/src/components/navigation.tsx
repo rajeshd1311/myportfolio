@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Linkedin, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export default function Navigation() {
@@ -77,9 +77,50 @@ export default function Navigation() {
                 {item.label}
               </button>
             ))}
+            
+            {/* Social Icons */}
+            <div className="flex items-center space-x-4 ml-6 border-l border-border dark:border-border pl-6">
+              <a
+                href="https://www.linkedin.com/in/rajesh-dutta-6a776b28/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-muted-foreground hover:text-accent dark:text-muted-foreground dark:hover:text-accent transition-colors"
+                data-testid="header-linkedin"
+                aria-label="LinkedIn Profile"
+              >
+                <Linkedin className="w-5 h-5" />
+              </a>
+              <a
+                href="mailto:mail.rajeshd1311@gmail.com"
+                className="text-muted-foreground hover:text-accent dark:text-muted-foreground dark:hover:text-accent transition-colors"
+                data-testid="header-email"
+                aria-label="Send Email"
+              >
+                <Mail className="w-5 h-5" />
+              </a>
+            </div>
           </div>
 
-          <div className="md:hidden">
+          <div className="md:hidden flex items-center space-x-4">
+            {/* Mobile Social Icons */}
+            <a
+              href="https://www.linkedin.com/in/rajesh-dutta-6a776b28/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted-foreground hover:text-accent dark:text-muted-foreground dark:hover:text-accent transition-colors"
+              data-testid="mobile-header-linkedin"
+              aria-label="LinkedIn Profile"
+            >
+              <Linkedin className="w-5 h-5" />
+            </a>
+            <a
+              href="mailto:mail.rajeshd1311@gmail.com"
+              className="text-muted-foreground hover:text-accent dark:text-muted-foreground dark:hover:text-accent transition-colors"
+              data-testid="mobile-header-email"
+              aria-label="Send Email"
+            >
+              <Mail className="w-5 h-5" />
+            </a>
             <Button
               variant="ghost"
               size="icon"
