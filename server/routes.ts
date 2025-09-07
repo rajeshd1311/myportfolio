@@ -3,6 +3,13 @@ import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import { insertContactSchema } from "@shared/schema";
 import { z } from "zod";
+import OpenAI from "openai";
+import { systemPrompt } from "../client/src/lib/knowledge-base.js";
+
+// Initialize OpenAI client
+const openai = new OpenAI({
+  apiKey: process.env.OPENAI_API_KEY,
+});
 
 export async function registerRoutes(app: Express): Promise<Server> {
   // Contact form submission
@@ -102,6 +109,51 @@ export async function registerRoutes(app: Express): Promise<Server> {
       res.status(500).json({ 
         success: false, 
         message: "Failed to fetch personal project" 
+      });
+    }
+  });
+
+  // Chat endpoint for AI assistant
+  app.post("/api/chat", async (req, res) => {
+    try {
+      const { message } = req.body;
+      
+      if (!message || typeof message !== 'string') {
+        res.status(400).json({ 
+          success: false, 
+          message: "Message is required and must be a string" 
+        });
+        return;
+      }
+
+      // the newest OpenAI model is "gpt-5" which was released August 7, 2025. do not change this unless explicitly requested by the user
+      const completion = await openai.chat.completions.create({
+        model: "gpt-5",
+        messages: [
+          {
+            role: "system",
+            content: systemPrompt
+          },
+          {
+            role: "user", 
+            content: message
+          }
+        ],
+        temperature: 0.7,
+        max_tokens: 300
+      });
+
+      const response = completion.choices[0]?.message?.content || "I'm sorry, I couldn't generate a response. Please try again.";
+
+      res.json({ 
+        success: true, 
+        response 
+      });
+    } catch (error) {
+      console.error("Chat API error:", error);
+      res.status(500).json({ 
+        success: false, 
+        message: "Failed to process chat request" 
       });
     }
   });

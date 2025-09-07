@@ -9,6 +9,7 @@ import Testimonials from "@/components/testimonials";
 import ContactSection from "@/components/contact-section";
 import Footer from "@/components/footer";
 import CaseStudyModal from "@/components/case-study-modal";
+import Chatbot from "@/components/chatbot";
 import { useState, useEffect } from "react";
 
 export default function Home() {
@@ -57,6 +58,8 @@ export default function Home() {
         caseStudyId={selectedCaseStudyId}
         onClose={() => setSelectedCaseStudyId(null)}
       />
+      
+      <Chatbot />
     </div>
   );
 }
