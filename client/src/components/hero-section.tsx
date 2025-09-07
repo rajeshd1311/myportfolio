@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import profileImage from "@assets/profile pic_1757265549298.jpeg";
 
 export default function HeroSection() {
   const scrollToSection = (sectionId: string) => {
@@ -46,7 +47,7 @@ export default function HeroSection() {
           <div className="fade-in stagger-2">
             <div className="relative">
               <img 
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=800" 
+                src={profileImage} 
                 alt="Rajesh Dutta - Senior Product Manager" 
                 className="rounded-2xl shadow-2xl w-full max-w-md mx-auto object-cover aspect-square"
                 data-testid="hero-image"
