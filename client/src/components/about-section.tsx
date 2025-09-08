@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Brain, Users, TrendingUp, Rocket, Settings, Handshake, Download } from "lucide-react";
+import resumePdf from "@assets/Resume-Rajesh Dutta_1757300060215.pdf";
 
 export default function AboutSection() {
   const coreExpertise = [
@@ -44,8 +45,13 @@ export default function AboutSection() {
   ];
 
   const handleDownloadResume = () => {
-    // In a real application, this would trigger a download
-    alert("Resume download would be triggered here. Please provide the actual resume file.");
+    // Create a link element and trigger download
+    const link = document.createElement('a');
+    link.href = resumePdf;
+    link.download = 'Rajesh-Dutta-Resume.pdf';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
   };
 
   return (
