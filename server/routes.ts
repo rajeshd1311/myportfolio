@@ -4,7 +4,7 @@ import { storage } from "./storage";
 import { insertContactSchema } from "@shared/schema";
 import { z } from "zod";
 import OpenAI from "openai";
-import { systemPrompt } from "../client/src/lib/knowledge-base.js";
+import { systemPrompt } from "../client/src/lib/knowledge-base";
 
 // Initialize OpenAI client
 const openai = new OpenAI({
