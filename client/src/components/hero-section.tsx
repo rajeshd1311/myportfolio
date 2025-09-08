@@ -18,9 +18,9 @@ export default function HeroSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="fade-in stagger-1">
-            <h1 className="text-5xl lg:text-6xl font-bold mb-6">
+            <h1 className="text-5xl lg:text-7xl font-bold mb-6 font-display">
               Building AI Products That
-              <span className="text-gradient block">Transform Industries</span>
+              <span className="ai-text-gradient block">Transform Industries</span>
             </h1>
             <p className="text-xl text-muted-foreground dark:text-muted-foreground mb-8 leading-relaxed">
               Senior Product Manager with 12+ years of experience across FMCG, Fintech, and Healthcare, specializing in building 0–1 products and AI-driven personalization platforms. Currently at Cigna Group, I drive CDP enhancements, personalization initiatives, and AI-native product strategy.
@@ -44,18 +44,21 @@ export default function HeroSection() {
             </div>
           </div>
           
-          <div className="fade-in stagger-2">
-            <div className="relative">
+          <div className="scale-in stagger-2">
+            <div className="relative floating">
+              <div className="absolute inset-0 ai-gradient-bg rounded-2xl opacity-20 blur-xl scale-110"></div>
               <img 
                 src={profileImage} 
                 alt="Rajesh Dutta - Senior Product Manager" 
-                className="rounded-2xl shadow-2xl w-full max-w-md mx-auto object-cover aspect-square"
+                className="relative rounded-2xl shadow-2xl w-full max-w-md mx-auto object-cover aspect-square ring-2 ring-primary/20"
                 data-testid="hero-image"
               />
-              <div className="absolute -bottom-6 -right-6 bg-accent text-accent-foreground dark:bg-accent dark:text-accent-foreground p-4 rounded-xl glass-effect">
-                <div className="text-sm font-semibold" data-testid="experience-years">13+ Years</div>
-                <div className="text-xs opacity-90" data-testid="experience-domain">AI/ML Products</div>
+              <div className="absolute -bottom-6 -right-6 glass-effect p-4 rounded-xl border backdrop-blur-2xl">
+                <div className="text-sm font-semibold text-primary dark:text-primary font-display" data-testid="experience-years">13+ Years</div>
+                <div className="text-xs text-muted-foreground dark:text-muted-foreground" data-testid="experience-domain">AI/ML Products</div>
               </div>
+              <div className="absolute -top-3 -left-3 w-6 h-6 bg-accent rounded-full animate-pulse opacity-80"></div>
+              <div className="absolute top-4 -right-2 w-4 h-4 bg-primary rounded-full animate-pulse opacity-60" style={{animationDelay: '1s'}}></div>
             </div>
           </div>
         </div>
