@@ -36,10 +36,16 @@ export default function PersonalProjects() {
   }
 
   return (
-    <section id="projects" className="py-20 bg-muted/50 dark:bg-muted/50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="projects" className="py-20 bg-gradient-to-br from-muted/30 via-background to-muted/30 dark:from-muted/30 dark:via-background dark:to-muted/30 relative overflow-hidden">
+      {/* Background decorative elements */}
+      <div className="absolute inset-0">
+        <div className="absolute top-1/3 right-1/4 w-32 h-32 bg-accent/10 rounded-full blur-2xl"></div>
+        <div className="absolute bottom-1/3 left-1/4 w-48 h-48 bg-primary/10 rounded-full blur-3xl"></div>
+      </div>
+      
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <div className="text-center mb-16 fade-in">
-          <h2 className="text-4xl font-bold mb-4 dark:text-foreground">Personal Projects</h2>
+          <h2 className="text-4xl font-bold mb-4 font-display dark:text-foreground">Personal Projects</h2>
           <p className="text-xl text-muted-foreground dark:text-muted-foreground max-w-3xl mx-auto">
             Side projects and experiments exploring the latest in AI/ML product development
           </p>
@@ -49,17 +55,20 @@ export default function PersonalProjects() {
           {projects.map((project, index) => (
             <Card 
               key={project.id} 
-              className={`card-hover fade-in stagger-${(index % 3) + 1} bg-card dark:bg-card border-border dark:border-border`}
+              className={`card-hover fade-in stagger-${(index % 3) + 1} bg-card/80 dark:bg-card/80 backdrop-blur-sm border-border/50 dark:border-border/50 hover:border-primary/30 dark:hover:border-primary/30 relative overflow-hidden group`}
               data-testid={`project-${project.id}`}
             >
-              <CardContent className="p-6">
-                <div className="mb-4">
+              <CardContent className="p-6 relative z-10">
+                {/* Subtle gradient overlay */}
+                <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-accent/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                <div className="mb-4 relative overflow-hidden rounded-xl">
                   <img 
                     src={project.imageUrl} 
                     alt={`${project.title} interface`}
-                    className="rounded-xl w-full h-40 object-cover"
+                    className="rounded-xl w-full h-40 object-cover group-hover:scale-105 transition-transform duration-300"
                     data-testid={`project-image-${project.id}`}
                   />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 </div>
                 
                 <div className="flex items-center gap-2 mb-3">

@@ -44,13 +44,13 @@ export default function CaseStudies({ onOpenCaseStudy }: CaseStudiesProps) {
   const getCategoryGradient = (category: string) => {
     switch (category) {
       case "fintech":
-        return "from-blue-500 to-purple-600";
+        return "from-blue-600 to-indigo-600";
       case "healthcare":
-        return "from-green-500 to-teal-600";
+        return "from-emerald-500 to-teal-600";
       case "ecommerce":
-        return "from-orange-500 to-red-600";
+        return "from-orange-500 to-amber-600";
       default:
-        return "from-purple-500 to-pink-600";
+        return "from-purple-600 to-violet-600";
     }
   };
 
@@ -70,7 +70,7 @@ export default function CaseStudies({ onOpenCaseStudy }: CaseStudiesProps) {
     <section id="case-studies" className="py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16 fade-in">
-          <h2 className="text-4xl font-bold mb-4 dark:text-foreground">Case Studies</h2>
+          <h2 className="text-4xl font-bold mb-4 font-display dark:text-foreground">Case Studies</h2>
           <p className="text-xl text-muted-foreground dark:text-muted-foreground max-w-3xl mx-auto">
             Deep dives into complex AI product challenges and solutions across different industries
           </p>
@@ -99,10 +99,12 @@ export default function CaseStudies({ onOpenCaseStudy }: CaseStudiesProps) {
           {filteredCaseStudies.map((study, index) => (
             <Card 
               key={study.id} 
-              className={`card-hover fade-in stagger-${(index % 4) + 2} bg-card dark:bg-card border-border dark:border-border`}
+              className={`card-hover fade-in stagger-${(index % 4) + 2} bg-card/80 dark:bg-card/80 backdrop-blur-sm border-border/50 dark:border-border/50 hover:border-primary/30 dark:hover:border-primary/30 relative overflow-hidden group`}
               data-testid={`case-study-${study.id}`}
             >
-              <CardContent className="p-8">
+              <CardContent className="p-8 relative z-10">
+                {/* Subtle gradient overlay */}
+                <div className={`absolute inset-0 bg-gradient-to-br ${getCategoryGradient(study.category)} opacity-0 group-hover:opacity-5 transition-opacity duration-500`}></div>
                 <div className="flex items-center gap-3 mb-6">
                   <div className={`w-12 h-12 bg-gradient-to-br ${getCategoryGradient(study.category)} rounded-lg flex items-center justify-center`}>
                     {getCategoryIcon(study.category)}
