@@ -70,8 +70,8 @@ export default function CaseStudies({ onOpenCaseStudy }: CaseStudiesProps) {
     <section id="case-studies" className="py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16 fade-in">
-          <h2 className="text-4xl font-bold mb-4 font-display dark:text-foreground">Case Studies</h2>
-          <p className="text-xl text-muted-foreground dark:text-muted-foreground max-w-3xl mx-auto">
+          <h2 className="text-3xl sm:text-4xl font-bold mb-4 font-display dark:text-foreground">Case Studies</h2>
+          <p className="text-lg sm:text-xl text-muted-foreground dark:text-muted-foreground max-w-3xl mx-auto">
             Deep dives into complex AI product challenges and solutions across different industries
           </p>
         </div>
@@ -95,14 +95,14 @@ export default function CaseStudies({ onOpenCaseStudy }: CaseStudiesProps) {
         </div>
 
         {/* Case Study Cards */}
-        <div className="grid lg:grid-cols-2 gap-8">
+        <div className="grid md:grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
           {filteredCaseStudies.map((study, index) => (
             <Card 
               key={study.id} 
               className={`card-hover fade-in stagger-${(index % 4) + 2} bg-card/80 dark:bg-card/80 backdrop-blur-sm border-border/50 dark:border-border/50 hover:border-primary/30 dark:hover:border-primary/30 relative overflow-hidden group`}
               data-testid={`case-study-${study.id}`}
             >
-              <CardContent className="p-8 relative z-10">
+              <CardContent className="p-4 sm:p-6 lg:p-8 relative z-10">
                 {/* Subtle gradient overlay */}
                 <div className={`absolute inset-0 bg-gradient-to-br ${getCategoryGradient(study.category)} opacity-0 group-hover:opacity-5 transition-opacity duration-500`}></div>
                 <div className="flex items-center gap-3 mb-6">
@@ -110,8 +110,8 @@ export default function CaseStudies({ onOpenCaseStudy }: CaseStudiesProps) {
                     {getCategoryIcon(study.category)}
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold text-card-foreground dark:text-card-foreground">{study.title}</h3>
-                    <p className="text-muted-foreground dark:text-muted-foreground">{study.company} • {study.category} • {study.timeframe}</p>
+                    <h3 className="text-lg sm:text-xl font-bold text-card-foreground dark:text-card-foreground">{study.title}</h3>
+                    <p className="text-sm text-muted-foreground dark:text-muted-foreground">{study.company} • {study.category} • {study.timeframe}</p>
                   </div>
                 </div>
 
@@ -119,7 +119,7 @@ export default function CaseStudies({ onOpenCaseStudy }: CaseStudiesProps) {
                   <img 
                     src={study.imageUrl} 
                     alt={`${study.title} screenshot`}
-                    className="rounded-xl w-full h-48 object-cover"
+                    className="rounded-xl w-full h-40 sm:h-48 object-cover"
                     data-testid={`case-study-image-${study.id}`}
                   />
                 </div>

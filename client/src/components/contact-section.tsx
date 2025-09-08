@@ -64,8 +64,8 @@ export default function ContactSection() {
     {
       icon: Linkedin,
       label: "LinkedIn",
-      value: "linkedin.com/in/rajesh-dutta",
-      href: "https://linkedin.com/in/rajesh-dutta",
+      value: "linkedin.com/in/rajeshdutta-6a776b28",
+      href: "https://www.linkedin.com/in/rajeshdutta-6a776b28/",
       testId: "contact-linkedin",
     },
     {
@@ -78,7 +78,7 @@ export default function ContactSection() {
     {
       icon: MapPin,
       label: "Location",
-      value: "San Francisco, CA",
+      value: "Chennai, India",
       testId: "contact-location",
     },
   ];
@@ -87,15 +87,15 @@ export default function ContactSection() {
     <section id="contact" className="py-20">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16 fade-in">
-          <h2 className="text-4xl font-bold mb-4 font-display dark:text-foreground">Let's Build Something Amazing</h2>
-          <p className="text-xl text-muted-foreground dark:text-muted-foreground">
+          <h2 className="text-3xl sm:text-4xl font-bold mb-4 font-display dark:text-foreground">Let's Build Something Amazing</h2>
+          <p className="text-lg sm:text-xl text-muted-foreground dark:text-muted-foreground">
             Ready to discuss your next AI product challenge? Let's connect and explore opportunities.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-12">
+        <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
           <div className="fade-in stagger-1">
-            <h3 className="text-2xl font-bold mb-6 font-display dark:text-foreground">Get In Touch</h3>
+            <h3 className="text-xl sm:text-2xl font-bold mb-6 font-display dark:text-foreground">Get In Touch</h3>
             <div className="space-y-4">
               {contactInfo.map((contact) => {
                 const IconComponent = contact.icon;
@@ -127,7 +127,7 @@ export default function ContactSection() {
 
           <div className="fade-in stagger-2">
             <Card className="bg-card/80 dark:bg-card/80 backdrop-blur-sm border-border/50 dark:border-border/50 hover:border-primary/30 dark:hover:border-primary/30 transition-all duration-300">
-              <CardContent className="p-6">
+              <CardContent className="p-4 sm:p-6">
                 <Form {...form}>
                   <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
                     <FormField
