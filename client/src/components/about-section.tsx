@@ -15,31 +15,31 @@ export default function AboutSection() {
 
   const experience = [
     {
-      title: "Senior Product Manager",
-      company: "The Cigna Group",
-      period: "2022 - Present",
-      description: "Driving CDP enhancements, personalization initiatives, and AI-native product strategy for healthcare solutions",
+      title: "Lead Product Manager",
+      company: "Crayon Data",
+      period: "2023 - Present",
+      description: "Leading cross-functional teams to build AI-powered platforms, serving 22mn+ customers with $400mn+ incremental value",
       isActive: true,
     },
     {
-      title: "Product Manager",
+      title: "Senior Product Manager", 
       company: "Crayon Data",
-      period: "2020 - 2022",
-      description: "Led $400M+ impact AI marketplace, building 0-1 products and AI-driven personalization platforms",
+      period: "2022 - 2023",
+      description: "Built Gen-AI powered systems reducing data onboarding time by 45% and offer processing by 80%",
       isActive: false,
     },
     {
       title: "Product Manager",
-      company: "Fintech Solutions",
-      period: "2016 - 2020",
-      description: "Built innovative fintech products focusing on user experience and scalable platform architecture",
+      company: "Crayon Data", 
+      period: "2019 - 2022",
+      description: "Developed AI-driven marketplace and personalization platform with measurable customer engagement improvements",
       isActive: false,
     },
     {
-      title: "Associate Product Manager",
-      company: "FMCG Company",
-      period: "2012 - 2016",
-      description: "Started career in FMCG, developing consumer products and learning foundational product management skills",
+      title: "Previous Roles",
+      company: "Various Companies",
+      period: "2011 - 2019",
+      description: "8+ years building foundational product management skills across different industries and domains",
       isActive: false,
     },
   ];
@@ -57,24 +57,24 @@ export default function AboutSection() {
   return (
     <section id="about" className="py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-16 items-start">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           <div className="fade-in stagger-1">
-            <h2 className="text-4xl font-bold mb-6 font-display dark:text-foreground">About Me</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-6 font-display dark:text-foreground">About Me</h2>
             <div className="space-y-4 text-muted-foreground dark:text-muted-foreground leading-relaxed">
-              <p>
-                I'm a Senior Product Manager with 12+ years of experience across FMCG, Fintech, and Healthcare, specializing in building 0–1 products and AI-driven personalization platforms. Throughout my career, I've led cross-functional teams to ship innovative solutions that drive significant business impact.
+              <p className="text-sm sm:text-base">
+                I'm a Lead Product Manager with 13+ years of experience specializing in AI-powered platforms and personalization. Throughout my career, I've led cross-functional teams to ship innovative solutions that drive significant business impact and serve millions of customers.
               </p>
-              <p>
-                Currently at Cigna Group, I drive CDP enhancements, personalization initiatives, and AI-native product strategy. My approach combines deep technical understanding with user-centric design principles to create products that solve real-world problems.
+              <p className="text-sm sm:text-base">
+                Currently at Crayon Data, I lead the development of AI-driven marketplaces that have generated $400mn+ incremental spends and $5mn+ incremental revenues for banking partners. My approach combines deep technical understanding with user-centric design to create production-grade AI solutions.
               </p>
-              <p>
-                My past successes include leading a $400M+ impact AI marketplace at Crayon Data, where I focused on building scalable platforms that leverage AI to deliver personalized experiences across different industries.
+              <p className="text-sm sm:text-base">
+                My key achievements include serving 22mn+ customers through personalized recommendations, reducing data processing times by 45-80% using Gen-AI, and increasing customer engagement by 35% through improved user experiences.
               </p>
             </div>
 
             <div className="mt-8">
               <h3 className="text-xl font-semibold mb-4 font-display dark:text-foreground">Core Expertise</h3>
-              <div className="grid md:grid-cols-2 gap-4">
+              <div className="grid sm:grid-cols-2 gap-3 sm:gap-4">
                 {coreExpertise.map((item) => {
                   const IconComponent = item.icon;
                   return (
@@ -101,8 +101,8 @@ export default function AboutSection() {
 
           <div className="fade-in stagger-2">
             <Card className="bg-card/80 dark:bg-card/80 backdrop-blur-sm border-border/50 dark:border-border/50 hover:border-primary/30 dark:hover:border-primary/30 transition-all duration-300">
-              <CardContent className="p-8">
-                <h3 className="text-2xl font-bold mb-6 font-display text-card-foreground dark:text-card-foreground">Experience</h3>
+              <CardContent className="p-4 sm:p-6 lg:p-8">
+                <h3 className="text-xl sm:text-2xl font-bold mb-6 font-display text-card-foreground dark:text-card-foreground">Experience</h3>
                 <div className="space-y-6">
                   {experience.map((exp, index) => (
                     <div 
@@ -110,7 +110,7 @@ export default function AboutSection() {
                       className={`border-l-2 ${exp.isActive ? 'border-accent' : 'border-muted'} pl-6`}
                       data-testid={`experience-${index}`}
                     >
-                      <div className="flex items-center gap-3 mb-2">
+                      <div className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3 mb-2">
                         <h4 className="font-semibold text-card-foreground dark:text-card-foreground">{exp.title}</h4>
                         <span className="text-sm text-muted-foreground dark:text-muted-foreground">{exp.period}</span>
                       </div>
@@ -122,10 +122,17 @@ export default function AboutSection() {
 
                 <div className="mt-8">
                   <h3 className="text-xl font-semibold mb-4 font-display text-card-foreground dark:text-card-foreground">Education</h3>
-                  <div className="border-l-2 border-accent pl-6" data-testid="education">
-                    <h4 className="font-semibold text-card-foreground dark:text-card-foreground">MBA, Technology Management</h4>
-                    <p className="text-muted-foreground dark:text-muted-foreground">Stanford Graduate School of Business</p>
-                    <p className="text-sm text-muted-foreground dark:text-muted-foreground">2016 - 2018</p>
+                  <div className="space-y-4">
+                    <div className="border-l-2 border-accent pl-6" data-testid="education-1">
+                      <h4 className="font-semibold text-card-foreground dark:text-card-foreground">PGDM (Marketing)</h4>
+                      <p className="text-muted-foreground dark:text-muted-foreground">Institute of Management Technology</p>
+                      <p className="text-sm text-muted-foreground dark:text-muted-foreground">Ghaziabad, 2012</p>
+                    </div>
+                    <div className="border-l-2 border-muted pl-6" data-testid="education-2">
+                      <h4 className="font-semibold text-card-foreground dark:text-card-foreground">M.Sc. (Computer Science)</h4>
+                      <p className="text-muted-foreground dark:text-muted-foreground">St. Xavier's College</p>
+                      <p className="text-sm text-muted-foreground dark:text-muted-foreground">Kolkata, 2009</p>
+                    </div>
                   </div>
                 </div>
               </CardContent>

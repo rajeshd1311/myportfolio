@@ -18,17 +18,17 @@ export default function HeroSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="fade-in stagger-1">
-            <h1 className="text-5xl lg:text-7xl font-bold mb-6 font-display">
+            <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold mb-6 font-display leading-tight">
               Building AI Products That
               <span className="ai-text-gradient block">Transform Industries</span>
             </h1>
-            <p className="text-xl text-muted-foreground dark:text-muted-foreground mb-8 leading-relaxed">
-              Senior Product Manager with 12+ years of experience across FMCG, Fintech, and Healthcare, specializing in building 0–1 products and AI-driven personalization platforms. Currently at Cigna Group, I drive CDP enhancements, personalization initiatives, and AI-native product strategy.
+            <p className="text-lg sm:text-xl text-muted-foreground dark:text-muted-foreground mb-8 leading-relaxed">
+              Lead Product Manager with 13+ years of experience specializing in AI-powered platforms and personalization. Currently at Crayon Data, leading cross-functional teams to build AI-driven marketplaces that serve 22mn+ customers and generate $400mn+ incremental value.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4">
+            <div className="flex flex-col sm:flex-row gap-4 mb-12">
               <Button
                 onClick={() => scrollToSection("#case-studies")}
-                className="bg-primary text-primary-foreground hover:bg-primary/90 dark:bg-primary dark:text-primary-foreground dark:hover:bg-primary/90"
+                className="bg-primary text-primary-foreground hover:bg-primary/90 dark:bg-primary dark:text-primary-foreground dark:hover:bg-primary/90 text-base px-8 py-3"
                 data-testid="view-case-studies-button"
               >
                 View Case Studies
@@ -36,11 +36,31 @@ export default function HeroSection() {
               <Button
                 variant="outline"
                 onClick={() => scrollToSection("#contact")}
-                className="border-border hover:bg-muted dark:border-border dark:hover:bg-muted"
+                className="border-border hover:bg-muted dark:border-border dark:hover:bg-muted text-base px-8 py-3"
                 data-testid="get-in-touch-button"
               >
                 Get In Touch
               </Button>
+            </div>
+            
+            {/* Key Metrics Section */}
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6">
+              <div className="glass-effect p-3 sm:p-4 rounded-lg text-center border backdrop-blur-2xl">
+                <div className="text-2xl sm:text-3xl font-bold text-primary dark:text-primary font-display">22M+</div>
+                <div className="text-xs sm:text-sm text-muted-foreground dark:text-muted-foreground">Customers Served</div>
+              </div>
+              <div className="glass-effect p-3 sm:p-4 rounded-lg text-center border backdrop-blur-2xl">
+                <div className="text-2xl sm:text-3xl font-bold text-primary dark:text-primary font-display">$400M+</div>
+                <div className="text-xs sm:text-sm text-muted-foreground dark:text-muted-foreground">Revenue Impact</div>
+              </div>
+              <div className="glass-effect p-3 sm:p-4 rounded-lg text-center border backdrop-blur-2xl">
+                <div className="text-2xl sm:text-3xl font-bold text-primary dark:text-primary font-display">13+</div>
+                <div className="text-xs sm:text-sm text-muted-foreground dark:text-muted-foreground">Years Experience</div>
+              </div>
+              <div className="glass-effect p-3 sm:p-4 rounded-lg text-center border backdrop-blur-2xl">
+                <div className="text-2xl sm:text-3xl font-bold text-primary dark:text-primary font-display">45%</div>
+                <div className="text-xs sm:text-sm text-muted-foreground dark:text-muted-foreground">Time Reduction</div>
+              </div>
             </div>
           </div>
           

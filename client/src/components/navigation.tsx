@@ -59,7 +59,7 @@ export default function Navigation() {
               Rajesh Dutta
             </button>
             <span className="ml-2 text-sm text-muted-foreground dark:text-muted-foreground">
-              Senior Product Manager
+              Lead Product Manager
             </span>
           </div>
           
