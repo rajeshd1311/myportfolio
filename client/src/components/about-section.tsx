@@ -53,7 +53,7 @@ export default function AboutSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-16 items-start">
           <div className="fade-in stagger-1">
-            <h2 className="text-4xl font-bold mb-6 dark:text-foreground">About Me</h2>
+            <h2 className="text-4xl font-bold mb-6 font-display dark:text-foreground">About Me</h2>
             <div className="space-y-4 text-muted-foreground dark:text-muted-foreground leading-relaxed">
               <p>
                 I'm a Senior Product Manager with 12+ years of experience across FMCG, Fintech, and Healthcare, specializing in building 0–1 products and AI-driven personalization platforms. Throughout my career, I've led cross-functional teams to ship innovative solutions that drive significant business impact.
@@ -67,7 +67,7 @@ export default function AboutSection() {
             </div>
 
             <div className="mt-8">
-              <h3 className="text-xl font-semibold mb-4 dark:text-foreground">Core Expertise</h3>
+              <h3 className="text-xl font-semibold mb-4 font-display dark:text-foreground">Core Expertise</h3>
               <div className="grid md:grid-cols-2 gap-4">
                 {coreExpertise.map((item) => {
                   const IconComponent = item.icon;
@@ -94,9 +94,9 @@ export default function AboutSection() {
           </div>
 
           <div className="fade-in stagger-2">
-            <Card className="bg-card dark:bg-card border-border dark:border-border">
+            <Card className="bg-card/80 dark:bg-card/80 backdrop-blur-sm border-border/50 dark:border-border/50 hover:border-primary/30 dark:hover:border-primary/30 transition-all duration-300">
               <CardContent className="p-8">
-                <h3 className="text-2xl font-bold mb-6 text-card-foreground dark:text-card-foreground">Experience</h3>
+                <h3 className="text-2xl font-bold mb-6 font-display text-card-foreground dark:text-card-foreground">Experience</h3>
                 <div className="space-y-6">
                   {experience.map((exp, index) => (
                     <div 
@@ -115,7 +115,7 @@ export default function AboutSection() {
                 </div>
 
                 <div className="mt-8">
-                  <h3 className="text-xl font-semibold mb-4 text-card-foreground dark:text-card-foreground">Education</h3>
+                  <h3 className="text-xl font-semibold mb-4 font-display text-card-foreground dark:text-card-foreground">Education</h3>
                   <div className="border-l-2 border-accent pl-6" data-testid="education">
                     <h4 className="font-semibold text-card-foreground dark:text-card-foreground">MBA, Technology Management</h4>
                     <p className="text-muted-foreground dark:text-muted-foreground">Stanford Graduate School of Business</p>

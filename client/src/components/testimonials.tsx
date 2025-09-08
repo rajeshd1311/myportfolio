@@ -27,10 +27,10 @@ export default function Testimonials() {
   ];
 
   return (
-    <section className="py-20 bg-muted/50 dark:bg-muted/50">
+    <section className="py-20 bg-gradient-to-br from-muted/30 via-background to-muted/30 dark:from-muted/30 dark:via-background dark:to-muted/30 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16 fade-in">
-          <h2 className="text-4xl font-bold mb-4 dark:text-foreground">What People Say</h2>
+          <h2 className="text-4xl font-bold mb-4 font-display dark:text-foreground">What People Say</h2>
           <p className="text-xl text-muted-foreground dark:text-muted-foreground">
             Feedback from colleagues, stakeholders, and team members
           </p>
@@ -40,7 +40,7 @@ export default function Testimonials() {
           {testimonials.map((testimonial, index) => (
             <Card 
               key={testimonial.id} 
-              className={`fade-in stagger-${index + 1} bg-card dark:bg-card border-border dark:border-border`}
+              className={`fade-in stagger-${index + 1} bg-card/80 dark:bg-card/80 backdrop-blur-sm border-border/50 dark:border-border/50 hover:border-primary/30 dark:hover:border-primary/30 card-hover relative overflow-hidden group`}
               data-testid={`testimonial-${testimonial.id}`}
             >
               <CardContent className="p-6">

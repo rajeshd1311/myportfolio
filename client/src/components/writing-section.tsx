@@ -66,7 +66,7 @@ export default function WritingSection() {
     <section id="writing" className="py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16 fade-in">
-          <h2 className="text-4xl font-bold mb-4 dark:text-foreground">Writing & Insights</h2>
+          <h2 className="text-4xl font-bold mb-4 font-display dark:text-foreground">Writing & Insights</h2>
           <p className="text-xl text-muted-foreground dark:text-muted-foreground max-w-3xl mx-auto">
             Sharing thoughts on AI product management, personalization strategies, and industry trends
           </p>
@@ -76,7 +76,7 @@ export default function WritingSection() {
           {placeholderArticles.map((article, index) => (
             <Card 
               key={article.id} 
-              className={`card-hover fade-in stagger-${(index % 4) + 1} bg-card dark:bg-card border-border dark:border-border`}
+              className={`card-hover fade-in stagger-${(index % 4) + 1} bg-card/80 dark:bg-card/80 backdrop-blur-sm border-border/50 dark:border-border/50 hover:border-primary/30 dark:hover:border-primary/30 relative overflow-hidden group`}
               data-testid={`article-${article.id}`}
             >
               <CardContent className="p-6">
