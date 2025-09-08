@@ -140,7 +140,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
           }
         ],
         temperature: 0.7,
-        max_tokens: 300
+        max_completion_tokens: 300
       });
 
       const response = completion.choices[0]?.message?.content || "I'm sorry, I couldn't generate a response. Please try again.";
