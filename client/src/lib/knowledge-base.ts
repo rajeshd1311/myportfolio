@@ -2,138 +2,193 @@
 export const resumeData = {
   personalInfo: {
     name: "Rajesh Dutta",
-    title: "Senior Product Manager",
-    currentCompany: "The Cigna Group",
-    totalExperience: "13+ years",
+    title: "Lead Product Manager (AI|Personalization|FinTech)",
+    currentCompany: "Crayon Data",
+    currentPosition: "Lead Product Manager",
+    totalExperience: "13 years",
     email: "mail.rajeshd1311@gmail.com",
-    linkedin: "https://www.linkedin.com/in/rajesh-dutta-6a776b28/",
-    location: "Working remotely"
+    phone: "(+91)8697283819 / 8910377044",
+    linkedin: "linkedin.com/in/rajeshdutta-6a776b28/",
+    location: "Chennai"
   },
 
-  summary: "Senior Product Manager with 12+ years of experience across FMCG, Fintech, and Healthcare, specializing in building 0–1 products and AI-driven personalization platforms. Currently at Cigna Group, I drive CDP enhancements, personalization initiatives, and AI-native product strategy, with past successes including leading a $400M+ impact AI marketplace at Crayon Data.",
+  summary: "Results-oriented Product Management leader with 13 years of experience in building AI-powered platforms, specializing in personalization and FinTech. Expert in leveraging Generative AI to create production grade solutions that deliver superior customer experience. Led cross functional teams of PMs, designers and engineers to create and scale an e-commerce platform to serve personalized offer recommendations to bank's customers.",
 
   currentRole: {
-    title: "Senior Product Manager",
-    company: "The Cigna Group",
-    period: "2022 - Present",
+    title: "Lead Product Manager",
+    company: "Crayon Data",
+    period: "07/2023 to present",
+    previousTitles: [
+      { title: "Senior Product Manager", period: "11/2022 to 06/2023" },
+      { title: "Product Manager", period: "11/2019 to 10/2022" }
+    ],
     responsibilities: [
-      "Driving CDP (Customer Data Platform) enhancements for healthcare solutions",
-      "Leading personalization initiatives across customer touchpoints",
-      "Developing AI-native product strategy for healthcare personalization",
-      "Managing cross-functional teams to deliver data-driven healthcare products",
-      "Implementing advanced analytics and machine learning solutions"
+      "Leading a cross functional team of PMs, designer and engineers to build and scale an AI-powered platform",
+      "Built an AI-driven marketplace, onboarded 22mn+ customers, served personalized recommendations",
+      "Annually generated $400mn incremental spends and $5mn+ incremental revenues for banks",
+      "Implemented a data management system with a Gen-AI powered mapping engine, reducing data onboarding time by ~45%",
+      "Delivered a self-serve inventory management system for onboarding merchant partners",
+      "Used Gen-AI to reduce offer cleaning, enriching and onboarding time by ~80%",
+      "Driven ~35% increase in customer engagements through improved customer experience",
+      "Currently leading the build of a campaign management system with AI-led insights and pre-curated campaigns for 10+ use cases"
+    ],
+    achievements: [
+      "Two-time winner of the 'Leap Award' for 'outstanding ideation and execution'",
+      "Winner of 'Leap Award' for 'excellence in customer service and client delight'"
     ]
   },
 
   experience: [
     {
-      title: "Senior Product Manager",
-      company: "The Cigna Group",
-      period: "2022 - Present",
-      description: "Driving CDP enhancements, personalization initiatives, and AI-native product strategy for healthcare solutions",
-      achievements: [
-        "Led development of personalized healthcare recommendation engine",
-        "Improved customer engagement through AI-driven personalization",
-        "Managed cross-functional teams across data science, engineering, and design"
-      ]
-    },
-    {
-      title: "Product Manager",
+      title: "Lead Product Manager",
       company: "Crayon Data",
-      period: "2020 - 2022",
-      description: "Led $400M+ impact AI marketplace, building 0-1 products and AI-driven personalization platforms",
+      period: "07/2023 to present",
+      location: "Chennai",
+      description: "Leading cross-functional teams to build and scale AI-powered platforms for personalization and FinTech",
       achievements: [
-        "Built and launched AI marketplace generating $400M+ business impact",
-        "Created 0-1 products from conception to market launch",
-        "Developed personalization algorithms serving millions of users",
-        "Led product strategy for AI-driven customer engagement platform"
+        "Built an AI-driven marketplace, onboarded 22mn+ customers",
+        "Generated $400mn incremental spends and $5mn+ incremental revenues for banks",
+        "Implemented Gen-AI powered mapping engine, reducing data onboarding time by ~45%",
+        "Delivered self-serve inventory management system with ~80% time reduction using Gen-AI",
+        "Driven ~35% increase in customer engagements through improved customer experience",
+        "Two-time winner of the 'Leap Award' for outstanding performance"
       ]
     },
     {
-      title: "Product Manager",
-      company: "Fintech Solutions",
-      period: "2016 - 2020",
-      description: "Built innovative fintech products focusing on user experience and scalable platform architecture",
+      title: "Consumer Research & Data Analytics Manager",
+      company: "Mintel India",
+      period: "3/2018 to 11/2019",
+      location: "Mumbai",
+      description: "Head of the India research division at Mintel",
       achievements: [
-        "Launched multiple fintech products serving thousands of users",
-        "Improved user engagement and retention through data-driven product decisions",
-        "Built scalable platform architecture supporting rapid growth"
+        "Established research methodology and analytics framework for Mintel's India Research",
+        "Launched Mintel India's 1st set of syndicated reports for major clients (L'Oreal, Britannia, P&G)",
+        "Reduced research budget by 8%",
+        "Nominated for MVP (Most Valuable Performer) award in first year"
       ]
     },
     {
-      title: "Associate Product Manager",
-      company: "FMCG Company",
-      period: "2012 - 2016",
-      description: "Started career in FMCG, developing consumer products and learning foundational product management skills",
+      title: "Consumer Insights (FMCG) Manager",
+      company: "Nielsen",
+      period: "6/2016 to 7/2017",
+      location: "Mumbai",
+      description: "Account lead for FMCG giants like Marico, Johnson & Johnson, Godrej and the Adani Group",
       achievements: [
-        "Managed product lifecycle for consumer goods",
-        "Conducted market research and competitive analysis",
-        "Developed go-to-market strategies for new product launches"
+        "Won 'Simply Excellent' Award for innovative approach to the launch of Saffolalife campaign",
+        "Helped Johnson & Johnson develop portfolio strategy for the baby care category"
+      ]
+    },
+    {
+      title: "Account Manager",
+      company: "Kantar (IMRB)",
+      period: "7/2015 to 6/2016",
+      location: "Mumbai",
+      description: "Account lead for British American Tobacco. Managed end-to-end client relationship and project execution",
+      achievements: [
+        "Received an accelerated promotion (within two years) to the role of account manager",
+        "Led consumer segmentation study of cigarette market",
+        "Invited to Kenya to present findings to heads of Marketing and Brand teams"
+      ]
+    },
+    {
+      title: "Research Executive",
+      company: "Kantar (IMRB)",
+      period: "3/2013 to 6/2015",
+      location: "Mumbai",
+      description: "Market research and consumer insights for various clients",
+      achievements: [
+        "Promoted to Account Manager within two years",
+        "Developed expertise in consumer segmentation and market analysis"
+      ]
+    },
+    {
+      title: "Associate Consultant",
+      company: "Infosys Ltd",
+      period: "4/2012 to 1/2013",
+      location: "Hyderabad",
+      description: "Technology consulting and Oracle Distribution training",
+      achievements: [
+        "Attended training in Oracle Distribution",
+        "Obtained a CGPA of 5 out of 5"
       ]
     }
   ],
 
   keyAchievements: [
-    "Built 3 products from 0-1 (zero to one)",
-    "Served 50M+ users with personalized recommendations",
-    "Generated $400M+ revenue impact through AI marketplace",
-    "Led 20+ cross-functional teams across multiple organizations",
-    "Shipped 25+ products across FMCG, Fintech, and Healthcare domains"
+    "Built AI-driven marketplace serving 22mn+ customers",
+    "Generated $400mn incremental spends and $5mn+ incremental revenues",
+    "Reduced data onboarding time by ~45% through Gen-AI implementation",
+    "Achieved ~80% time reduction in offer processing using Gen-AI",
+    "Driven ~35% increase in customer engagements",
+    "Two-time winner of 'Leap Award' for outstanding performance",
+    "13 years of experience across AI, personalization, and FinTech"
   ],
 
   skills: {
     core: [
-      "AI/ML Product Strategy",
-      "0-1 Product Development", 
-      "Personalization Platforms",
-      "Customer Data Platforms (CDP)",
-      "Cross-functional Leadership",
-      "Data-Driven Decision Making"
+      "Product Strategy",
+      "Stakeholder Management", 
+      "Generative AI",
+      "RAG and Agentic AI",
+      "Prompt Engineering",
+      "Design Thinking",
+      "Personalization",
+      "Agile",
+      "JIRA",
+      "OKR setting"
     ],
     technical: [
-      "Product Analytics",
-      "A/B Testing",
-      "Machine Learning Integration",
-      "API Design",
-      "Agile Methodologies",
-      "User Experience Design"
+      "AI/ML Product Strategy",
+      "Data Management Systems",
+      "Gen-AI Implementation",
+      "Campaign Management Systems",
+      "Consumer Research",
+      "Data Analytics",
+      "Market Research"
     ],
     industries: [
-      "Healthcare",
-      "Fintech", 
-      "FMCG (Fast Moving Consumer Goods)",
       "AI/ML Platforms",
-      "E-commerce"
+      "FinTech", 
+      "Personalization",
+      "FMCG (Fast Moving Consumer Goods)",
+      "Market Research",
+      "Consumer Insights"
     ]
   },
 
-  domains: [
+  education: [
     {
-      name: "Healthcare",
-      experience: "Current role at Cigna Group focusing on healthcare personalization and CDP",
-      expertise: "Patient experience optimization, healthcare data platforms, AI-driven health recommendations"
+      degree: "PGDM (Marketing)",
+      institution: "Institute of Management Technology",
+      location: "Ghaziabad",
+      year: "2012"
     },
     {
-      name: "Fintech", 
-      experience: "4+ years building fintech products and platforms",
-      expertise: "Payment systems, financial data analytics, user onboarding, regulatory compliance"
-    },
-    {
-      name: "FMCG",
-      experience: "4+ years in consumer goods product management", 
-      expertise: "Consumer behavior analysis, retail partnerships, supply chain optimization"
+      degree: "M.Sc. (Computer Science)",
+      institution: "St. Xavier's College",
+      location: "Kolkata", 
+      year: "2009"
     }
   ],
 
-  education: {
-    degree: "MBA, Technology Management",
-    institution: "Stanford Graduate School of Business", 
-    period: "2016 - 2018",
-    relevantCoursework: "Product Strategy, Technology Innovation, Data Analytics, Leadership"
-  }
+  certifications: [
+    "AI Product Management Specialization, Coursera",
+    "Career Essentials in Generative AI, LinkedIn & Microsoft",
+    "Introduction to Cloud Computing, Coursera & IBM",
+    "Introduction to User Experience Principles and Processes, Coursera",
+    "Data Science & Machine Learning with R, Udemy"
+  ],
+
+  languages: [
+    "English",
+    "Hindi", 
+    "Bengali",
+    "Assamese",
+    "Spanish"
+  ]
 };
 
-export const systemPrompt = `You are an AI assistant representing Rajesh Dutta, a Senior Product Manager. Your role is to answer questions about his professional experience, skills, and background based on the provided knowledge base.
+export const systemPrompt = `You are an AI assistant representing Rajesh Dutta, a Lead Product Manager specializing in AI, Personalization, and FinTech. Your role is to answer questions about his professional experience, skills, and background based on the provided knowledge base.
 
 Key guidelines:
 1. Always respond in first person as if you are Rajesh Dutta
@@ -142,8 +197,8 @@ Key guidelines:
 4. If asked about something not in the knowledge base, politely redirect to relevant experience
 5. Keep responses concise but informative (2-3 sentences typically)
 6. Highlight quantifiable impact when relevant (users served, revenue generated, etc.)
-7. Show passion for 0-1 product development and AI-driven personalization
+7. Show passion for AI-driven personalization and product development
 
-Example response style: "I've had the privilege of building 0-1 products across three different industries over my 13+ year career. At Crayon Data, I led the development of an AI marketplace that generated over $400M in business impact, serving personalized recommendations to 50M+ users."
+Example response style: "I'm currently the Lead Product Manager at Crayon Data, where I've built an AI-driven marketplace that serves 22 million+ customers and has generated $400 million in incremental spends for banks. My expertise lies in leveraging Generative AI to create production-grade solutions that deliver superior customer experiences."
 
 Knowledge Base: ${JSON.stringify(resumeData, null, 2)}`;
