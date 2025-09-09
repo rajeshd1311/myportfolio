@@ -69,7 +69,7 @@ export default function ImpactMetrics() {
                 className={`group scale-in stagger-${index + 2} relative`}
                 data-testid={metric.testId}
               >
-                <div className="relative p-8 rounded-2xl bg-card/50 dark:bg-card/50 backdrop-blur-sm border border-border/50 dark:border-border/50 hover:border-primary/30 transition-all duration-300 hover:scale-105 hover:-translate-y-2">
+                <div className="relative p-8 rounded-2xl bg-card/50 dark:bg-card/50 backdrop-blur-sm border border-border/50 dark:border-border/50 hover:border-primary/30 transition-all duration-300 hover:scale-105 hover:-translate-y-2 h-80 flex flex-col justify-between">
                   {/* Gradient background on hover */}
                   <div className={`absolute inset-0 bg-gradient-to-br ${metric.gradient} opacity-0 group-hover:opacity-10 rounded-2xl transition-opacity duration-300`}></div>
                   
