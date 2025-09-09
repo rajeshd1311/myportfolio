@@ -80,7 +80,7 @@ export default function ImpactMetrics() {
                   
                   {/* Value with animated counter effect */}
                   <div className="text-center">
-                    <div className={`text-5xl font-bold font-display mb-3 ai-text-gradient ${isVisible ? 'animate-pulse' : ''}`}>
+                    <div className={`text-5xl font-bold font-display mb-3 text-primary dark:text-primary ${isVisible ? 'animate-pulse' : ''}`}>
                       {metric.value}
                     </div>
                     <div className="text-foreground dark:text-foreground font-semibold mb-2">
