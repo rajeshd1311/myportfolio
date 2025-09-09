@@ -19,8 +19,8 @@ export default function HeroSection() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="fade-in stagger-1">
             <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold mb-6 font-display leading-tight">
-              Building AI Products That
-              <span className="ai-text-gradient block">Transform Industries</span>
+              Launching and scaling AI products that 
+              <span className="ai-text-gradient block">solve user pain points</span>
             </h1>
             <p className="text-lg sm:text-xl text-muted-foreground dark:text-muted-foreground mb-8 leading-relaxed">
               Lead Product Manager with 13+ years of experience specializing in AI-powered platforms and personalization. Currently at Crayon Data, leading cross-functional teams to build AI-driven marketplaces that serve 22mn+ customers and generate $400mn+ incremental value.
