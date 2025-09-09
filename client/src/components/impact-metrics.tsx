@@ -15,24 +15,24 @@ export default function ImpactMetrics() {
     },
     { 
       icon: Users, 
-      value: "50M+", 
-      label: "Users Served Personalized Recommendations", 
+      value: "22mn+", 
+      label: "Customers Served Personalized Recommendations", 
       testId: "users-metric",
       description: "AI-driven personalization at scale",
       gradient: "from-purple-500 to-pink-500"
     },
     { 
       icon: DollarSign, 
-      value: "$400M+", 
-      label: "Revenue Impact", 
+      value: "$5mn", 
+      label: "Annual Incremental Revenues Generated", 
       testId: "revenue-metric",
-      description: "Directly attributable business value",
+      description: "Generated for banks annually",
       gradient: "from-green-500 to-emerald-500"
     },
     { 
       icon: TrendingUp, 
-      value: "20+", 
-      label: "Cross-functional Teams Led", 
+      value: "21", 
+      label: "Cross-functional Team Members Led", 
       testId: "teams-metric",
       description: "Engineering, data science, design",
       gradient: "from-orange-500 to-red-500"
