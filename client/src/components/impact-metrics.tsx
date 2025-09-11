@@ -1,5 +1,59 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { TrendingUp, Users, DollarSign, Target } from "lucide-react";
+
+// Animated Counter Component
+function AnimatedCounter({ end, duration = 2000, prefix = "", suffix = "" }: { 
+  end: number; 
+  duration?: number; 
+  prefix?: string; 
+  suffix?: string; 
+}) {
+  const [count, setCount] = useState(0);
+  const [isVisible, setIsVisible] = useState(false);
+  const counterRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting && !isVisible) {
+          setIsVisible(true);
+        }
+      },
+      { threshold: 0.3 }
+    );
+
+    if (counterRef.current) {
+      observer.observe(counterRef.current);
+    }
+
+    return () => observer.disconnect();
+  }, [isVisible]);
+
+  useEffect(() => {
+    if (!isVisible) return;
+
+    let startTime: number;
+    const animate = (currentTime: number) => {
+      if (!startTime) startTime = currentTime;
+      const progress = Math.min((currentTime - startTime) / duration, 1);
+      
+      const easeOutQuart = 1 - Math.pow(1 - progress, 4);
+      setCount(Math.floor(easeOutQuart * end));
+
+      if (progress < 1) {
+        requestAnimationFrame(animate);
+      }
+    };
+
+    requestAnimationFrame(animate);
+  }, [isVisible, end, duration]);
+
+  return (
+    <div ref={counterRef} className="text-6xl font-bold font-display">
+      {prefix}{count.toLocaleString()}{suffix}
+    </div>
+  );
+}
 
 export default function ImpactMetrics() {
   const [isVisible, setIsVisible] = useState(false);
@@ -7,35 +61,39 @@ export default function ImpactMetrics() {
   const metrics = [
     { 
       icon: Target, 
-      value: "3", 
+      animatedValue: { end: 3, prefix: "", suffix: "" },
       label: "0-1 Products Shipped", 
       testId: "products-metric",
       description: "Built from conception to launch",
-      gradient: "from-blue-500 to-cyan-500"
+      gradient: "from-blue-500 to-cyan-500",
+      bgPattern: "rotate-12"
     },
     { 
       icon: Users, 
-      value: "22mn+", 
+      animatedValue: { end: 22, prefix: "", suffix: "M+" },
       label: "Customers Served Personalized Recommendations", 
       testId: "users-metric",
       description: "AI-driven personalization at scale",
-      gradient: "from-purple-500 to-pink-500"
+      gradient: "from-purple-500 to-pink-500",
+      bgPattern: "-rotate-12"
     },
     { 
       icon: DollarSign, 
-      value: "$5mn", 
+      animatedValue: { end: 5, prefix: "$", suffix: "M" },
       label: "Annual Incremental Revenues Generated", 
       testId: "revenue-metric",
       description: "Generated for banks annually",
-      gradient: "from-green-500 to-emerald-500"
+      gradient: "from-green-500 to-emerald-500",
+      bgPattern: "rotate-6"
     },
     { 
       icon: TrendingUp, 
-      value: "21", 
+      animatedValue: { end: 21, prefix: "", suffix: "" },
       label: "Cross-functional Team Members Led", 
       testId: "teams-metric",
       description: "Engineering, data science, design",
-      gradient: "from-orange-500 to-red-500"
+      gradient: "from-orange-500 to-red-500",
+      bgPattern: "-rotate-6"
     },
   ];
 
@@ -78,10 +136,20 @@ export default function ImpactMetrics() {
                     <Icon className="w-8 h-8 text-white" />
                   </div>
                   
+                  {/* Animated pattern background */}
+                  <div className={`absolute inset-0 opacity-5 ${metric.bgPattern}`}>
+                    <div className="w-full h-full bg-gradient-to-br from-primary/20 to-accent/20 rounded-2xl"></div>
+                  </div>
+                  
                   {/* Value with animated counter effect */}
-                  <div className="text-center">
-                    <div className={`text-5xl font-bold font-display mb-3 text-primary dark:text-primary ${isVisible ? 'animate-pulse' : ''}`}>
-                      {metric.value}
+                  <div className="text-center relative z-10">
+                    <div className="text-primary dark:text-primary mb-3">
+                      <AnimatedCounter 
+                        end={metric.animatedValue.end}
+                        prefix={metric.animatedValue.prefix}
+                        suffix={metric.animatedValue.suffix}
+                        duration={2500}
+                      />
                     </div>
                     <div className="text-foreground dark:text-foreground font-semibold mb-2">
                       {metric.label}
