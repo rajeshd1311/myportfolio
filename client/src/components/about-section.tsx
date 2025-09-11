@@ -55,8 +55,15 @@ export default function AboutSection() {
   };
 
   return (
-    <section id="about" className="py-20">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="about" className="py-20 relative overflow-hidden">
+      {/* Subtle background pattern */}
+      <div className="absolute inset-0 opacity-30">
+        <div className="absolute top-1/4 left-1/4 w-2 h-2 bg-primary/30 rounded-full animate-pulse"></div>
+        <div className="absolute top-3/4 right-1/4 w-1 h-1 bg-accent/40 rounded-full animate-pulse" style={{animationDelay: '1s'}}></div>
+        <div className="absolute bottom-1/3 left-1/3 w-1.5 h-1.5 bg-primary/20 rounded-full animate-pulse" style={{animationDelay: '2s'}}></div>
+      </div>
+      
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           <div className="fade-in stagger-1">
             <h2 className="text-3xl sm:text-4xl font-bold mb-6 font-display dark:text-foreground">About Me</h2>
@@ -73,14 +80,24 @@ export default function AboutSection() {
             </div>
 
             <div className="mt-8">
-              <h3 className="text-xl font-semibold mb-4 font-display dark:text-foreground">Core Expertise</h3>
-              <div className="grid sm:grid-cols-2 gap-3 sm:gap-4">
-                {coreExpertise.map((item) => {
+              <h3 className="text-xl font-semibold mb-6 font-display dark:text-foreground">Core Expertise</h3>
+              <div className="grid sm:grid-cols-2 gap-4">
+                {coreExpertise.map((item, index) => {
                   const IconComponent = item.icon;
                   return (
-                    <div key={item.label} className="flex items-center gap-2">
-                      <IconComponent className="w-5 h-5 text-accent dark:text-accent" />
-                      <span className="text-foreground dark:text-foreground">{item.label}</span>
+                    <div 
+                      key={item.label} 
+                      className="dashboard-card p-4 rounded-lg group hover:scale-105 transition-all duration-300 cursor-pointer"
+                      style={{animationDelay: `${index * 100}ms`}}
+                    >
+                      <div className="flex items-center gap-3">
+                        <div className="p-2 rounded-lg bg-primary/10 group-hover:bg-primary/20 transition-colors duration-300">
+                          <IconComponent className="w-5 h-5 text-primary dark:text-primary" />
+                        </div>
+                        <span className="text-foreground dark:text-foreground font-medium group-hover:text-primary transition-colors duration-300">
+                          {item.label}
+                        </span>
+                      </div>
                     </div>
                   );
                 })}
@@ -100,22 +117,34 @@ export default function AboutSection() {
           </div>
 
           <div className="fade-in stagger-2">
-            <Card className="bg-card/80 dark:bg-card/80 backdrop-blur-sm border-border/50 dark:border-border/50 hover:border-primary/30 dark:hover:border-primary/30 transition-all duration-300">
+            <Card className="glass-advanced hover:shadow-2xl transition-all duration-500 floating">
               <CardContent className="p-4 sm:p-6 lg:p-8">
-                <h3 className="text-xl sm:text-2xl font-bold mb-6 font-display text-card-foreground dark:text-card-foreground">Experience</h3>
-                <div className="space-y-6">
+                <h3 className="text-xl sm:text-2xl font-bold mb-6 font-display text-card-foreground dark:text-card-foreground flex items-center gap-2">
+                  <div className="w-2 h-2 bg-primary rounded-full animate-pulse"></div>
+                  Experience Timeline
+                </h3>
+                <div className="space-y-6 relative">
+                  {/* Timeline line */}
+                  <div className="absolute left-3 top-0 bottom-0 w-0.5 bg-gradient-to-b from-primary via-accent to-muted"></div>
+                  
                   {experience.map((exp, index) => (
                     <div 
                       key={index} 
-                      className={`border-l-2 ${exp.isActive ? 'border-accent' : 'border-muted'} pl-6`}
+                      className={`relative pl-8 group hover:bg-primary/5 rounded-lg p-3 transition-all duration-300 ${exp.isActive ? 'bg-primary/10' : ''}`}
                       data-testid={`experience-${index}`}
+                      style={{animationDelay: `${index * 200}ms`}}
                     >
-                      <div className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3 mb-2">
-                        <h4 className="font-semibold text-card-foreground dark:text-card-foreground">{exp.title}</h4>
-                        <span className="text-sm text-muted-foreground dark:text-muted-foreground">{exp.period}</span>
+                      {/* Timeline dot */}
+                      <div className={`absolute left-0 top-4 w-6 h-6 rounded-full border-2 ${exp.isActive ? 'bg-primary border-primary shadow-lg shadow-primary/50' : 'bg-background border-muted'} group-hover:scale-125 transition-all duration-300`}>
+                        {exp.isActive && <div className="w-2 h-2 bg-white rounded-full absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>}
                       </div>
-                      <p className="text-muted-foreground dark:text-muted-foreground mb-2">{exp.company}</p>
-                      <p className="text-sm text-muted-foreground dark:text-muted-foreground">{exp.description}</p>
+                      
+                      <div className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3 mb-2">
+                        <h4 className="font-semibold text-card-foreground dark:text-card-foreground group-hover:text-primary transition-colors duration-300">{exp.title}</h4>
+                        <span className="text-sm text-muted-foreground dark:text-muted-foreground px-2 py-1 bg-muted/50 rounded-full">{exp.period}</span>
+                      </div>
+                      <p className="text-primary dark:text-primary mb-2 font-medium">{exp.company}</p>
+                      <p className="text-sm text-muted-foreground dark:text-muted-foreground leading-relaxed">{exp.description}</p>
                     </div>
                   ))}
                 </div>
