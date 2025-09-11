@@ -57,33 +57,33 @@ export default function HeroSection() {
               </Button>
             </div>
             
-            {/* Executive Dashboard Metrics */}
+            {/* Executive Leadership Metrics */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6">
-              <div className="dashboard-card p-3 sm:p-4 rounded-lg text-center relative group hover:scale-105 transition-all duration-300">
+              <div className="glass-ultra executive-metric leadership-hover p-3 sm:p-4 rounded-lg text-center relative group">
                 <div className="absolute inset-0 bg-gradient-to-r from-blue-500/10 to-cyan-500/10 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 <div className="relative z-10">
-                  <div className="text-2xl sm:text-3xl font-bold text-primary dark:text-primary font-display">22M+</div>
+                  <div className="text-2xl sm:text-3xl font-bold executive-text font-display">22M+</div>
                   <div className="text-xs sm:text-sm text-muted-foreground dark:text-muted-foreground">Customers Served</div>
                 </div>
               </div>
-              <div className="dashboard-card p-3 sm:p-4 rounded-lg text-center relative group hover:scale-105 transition-all duration-300">
+              <div className="glass-ultra executive-metric leadership-hover p-3 sm:p-4 rounded-lg text-center relative group">
                 <div className="absolute inset-0 bg-gradient-to-r from-green-500/10 to-emerald-500/10 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 <div className="relative z-10">
-                  <div className="text-2xl sm:text-3xl font-bold text-primary dark:text-primary font-display">$400M+</div>
+                  <div className="text-2xl sm:text-3xl font-bold executive-text font-display">$400M+</div>
                   <div className="text-xs sm:text-sm text-muted-foreground dark:text-muted-foreground">Revenue Impact</div>
                 </div>
               </div>
-              <div className="dashboard-card p-3 sm:p-4 rounded-lg text-center relative group hover:scale-105 transition-all duration-300">
+              <div className="glass-ultra executive-metric leadership-hover p-3 sm:p-4 rounded-lg text-center relative group">
                 <div className="absolute inset-0 bg-gradient-to-r from-purple-500/10 to-pink-500/10 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 <div className="relative z-10">
-                  <div className="text-2xl sm:text-3xl font-bold text-primary dark:text-primary font-display">13+</div>
+                  <div className="text-2xl sm:text-3xl font-bold executive-text font-display">13+</div>
                   <div className="text-xs sm:text-sm text-muted-foreground dark:text-muted-foreground">Years Experience</div>
                 </div>
               </div>
-              <div className="dashboard-card p-3 sm:p-4 rounded-lg text-center relative group hover:scale-105 transition-all duration-300">
+              <div className="glass-ultra executive-metric leadership-hover p-3 sm:p-4 rounded-lg text-center relative group">
                 <div className="absolute inset-0 bg-gradient-to-r from-orange-500/10 to-red-500/10 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 <div className="relative z-10">
-                  <div className="text-2xl sm:text-3xl font-bold text-primary dark:text-primary font-display">45%</div>
+                  <div className="text-2xl sm:text-3xl font-bold executive-text font-display">45%</div>
                   <div className="text-xs sm:text-sm text-muted-foreground dark:text-muted-foreground">Time Reduction</div>
                 </div>
               </div>
