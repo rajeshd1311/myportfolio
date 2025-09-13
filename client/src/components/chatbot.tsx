@@ -34,7 +34,7 @@ export default function Chatbot() {
   const chatMutation = useMutation({
     mutationFn: async (message: string): Promise<ChatResponse> => {
       const response = await apiRequest("POST", "/api/chat", { message });
-      return response as unknown as ChatResponse;
+      return await response.json() as ChatResponse;
     },
     onSuccess: (data) => {
       const botMessage: Message = {
