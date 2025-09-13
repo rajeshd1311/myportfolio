@@ -142,7 +142,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
         max_completion_tokens: 300
       });
 
-      const response = completion.choices[0]?.message?.content || "I'm sorry, I couldn't generate a response. Please try again.";
+      const response = completion.choices[0]?.message?.content || "Sorry, I couldn't find that information, but you can mail Rajesh at mail.rajeshd1311@gmail.com or send a message on LinkedIn (https://www.linkedin.com/in/rajesh-dutta-aipm1311/) and he will reply back.";
 
       res.json({ 
         success: true, 
@@ -152,7 +152,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
       console.error("Chat API error:", error);
       res.status(500).json({ 
         success: false, 
-        message: "Failed to process chat request" 
+        response: "Sorry, I couldn't find that information, but you can mail Rajesh at mail.rajeshd1311@gmail.com or send a message on LinkedIn (https://www.linkedin.com/in/rajesh-dutta-aipm1311/) and he will reply back." 
       });
     }
   });

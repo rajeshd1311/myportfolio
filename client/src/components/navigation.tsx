@@ -82,7 +82,7 @@ export default function Navigation() {
             {/* Social Icons */}
             <div className="flex items-center space-x-4 ml-6 border-l border-border dark:border-border pl-6">
               <a
-                href="https://www.linkedin.com/in/rajesh-dutta-6a776b28/"
+                href="https://www.linkedin.com/in/rajesh-dutta-aipm1311/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-accent dark:text-muted-foreground dark:hover:text-accent transition-colors"

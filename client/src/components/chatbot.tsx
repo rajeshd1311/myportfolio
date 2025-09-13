@@ -39,7 +39,7 @@ export default function Chatbot() {
     onSuccess: (data) => {
       const botMessage: Message = {
         id: Date.now().toString() + '_bot',
-        content: data.response,
+        content: data.response || "Sorry, I couldn't find that information, but you can mail Rajesh at mail.rajeshd1311@gmail.com or send a message on LinkedIn (https://www.linkedin.com/in/rajesh-dutta-aipm1311/) and he will reply back.",
         sender: 'bot',
         timestamp: new Date()
       };
@@ -48,7 +48,7 @@ export default function Chatbot() {
     onError: () => {
       const errorMessage: Message = {
         id: Date.now().toString() + '_error',
-        content: "I'm sorry, I'm having trouble responding right now. Please try again later.",
+        content: "Sorry, I couldn't find that information, but you can mail Rajesh at mail.rajeshd1311@gmail.com or send a message on LinkedIn (https://www.linkedin.com/in/rajesh-dutta-aipm1311/) and he will reply back.",
         sender: 'bot',
         timestamp: new Date()
       };

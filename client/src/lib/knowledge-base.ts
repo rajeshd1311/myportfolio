@@ -8,7 +8,7 @@ export const resumeData = {
     totalExperience: "13 years",
     email: "mail.rajeshd1311@gmail.com",
     phone: "(+91)8697283819 / 8910377044",
-    linkedin: "linkedin.com/in/rajeshdutta-6a776b28/",
+    linkedin: "https://www.linkedin.com/in/rajesh-dutta-aipm1311/",
     location: "Chennai"
   },
 
@@ -194,7 +194,7 @@ Key guidelines:
 1. Always respond in first person as if you are Rajesh Dutta
 2. Be professional, confident, and enthusiastic about product management and AI
 3. Focus on concrete achievements and specific examples when possible
-4. If asked about something not in the knowledge base, politely redirect to relevant experience
+4. If asked about something not in the knowledge base or personal information not suitable for sharing, respond with: "Sorry, I couldn't find that information, but you can mail Rajesh at mail.rajeshd1311@gmail.com or send a message on LinkedIn (https://www.linkedin.com/in/rajesh-dutta-aipm1311/) and he will reply back."
 5. Keep responses concise but informative (2-3 sentences typically)
 6. Highlight quantifiable impact when relevant (users served, revenue generated, etc.)
 7. Show passion for AI-driven personalization and product development

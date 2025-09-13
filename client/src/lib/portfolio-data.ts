@@ -13,7 +13,7 @@ export const personalInfo = {
   title: "Senior Product Manager",
   location: "San Francisco, CA",
   email: "rajesh@rajesh-dutta.com",
-  linkedin: "https://linkedin.com/in/rajesh-dutta",
+  linkedin: "https://www.linkedin.com/in/rajesh-dutta-aipm1311/",
   twitter: "https://twitter.com/rajesh_dutta",
   github: "https://github.com/rajesh-dutta",
 };

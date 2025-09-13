@@ -64,8 +64,8 @@ export default function ContactSection() {
     {
       icon: Linkedin,
       label: "LinkedIn",
-      value: "linkedin.com/in/rajeshdutta-6a776b28",
-      href: "https://www.linkedin.com/in/rajeshdutta-6a776b28/",
+      value: "linkedin.com/in/rajesh-dutta-aipm1311",
+      href: "https://www.linkedin.com/in/rajesh-dutta-aipm1311/",
       testId: "contact-linkedin",
     },
     {

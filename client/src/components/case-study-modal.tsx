@@ -53,18 +53,28 @@ export default function CaseStudyModal({ caseStudyId, onClose }: CaseStudyModalP
         ) : caseStudy ? (
           <>
             <DialogHeader>
-              <div className="flex items-center gap-3 mb-4">
-                <div className={`w-12 h-12 bg-gradient-to-br ${getCategoryGradient(caseStudy.category)} rounded-lg flex items-center justify-center`}>
-                  {getCategoryIcon(caseStudy.category)}
+              <div className="flex items-center justify-between mb-4">
+                <div className="flex items-center gap-3">
+                  <div className={`w-12 h-12 bg-gradient-to-br ${getCategoryGradient(caseStudy.category)} rounded-lg flex items-center justify-center`}>
+                    {getCategoryIcon(caseStudy.category)}
+                  </div>
+                  <div>
+                    <DialogTitle className="text-3xl font-bold text-card-foreground dark:text-card-foreground">
+                      {caseStudy.title}
+                    </DialogTitle>
+                    <p className="text-muted-foreground dark:text-muted-foreground">
+                      {caseStudy.company} • {caseStudy.category} • {caseStudy.timeframe}
+                    </p>
+                  </div>
                 </div>
-                <div>
-                  <DialogTitle className="text-3xl font-bold text-card-foreground dark:text-card-foreground">
-                    {caseStudy.title}
-                  </DialogTitle>
-                  <p className="text-muted-foreground dark:text-muted-foreground">
-                    {caseStudy.company} • {caseStudy.category} • {caseStudy.timeframe}
-                  </p>
-                </div>
+                <button
+                  onClick={onClose}
+                  className="p-2 rounded-full hover:bg-muted transition-colors"
+                  data-testid="close-case-study-modal"
+                  aria-label="Close case study modal"
+                >
+                  <X className="w-6 h-6 text-muted-foreground hover:text-foreground" />
+                </button>
               </div>
             </DialogHeader>
 
