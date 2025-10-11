@@ -120,6 +120,17 @@ export class MemStorage implements IStorage {
         githubUrl: "https://github.com/alexchen/product-metrics",
         imageUrl: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
         order: 3,
+      },
+      {
+        id: "4",
+        title: "ArXiv Top25 AI papers Daily Digest",
+        description: "Extracts the top 25 AI research papers everyday from ArXiv, one of the leading research portals on AI, Summarizes all the papers in simple to understand, non-technical language, classifies them into themes (e.g. AI in healthcare, AI in NLP, etc.) and triggers a daily mail automatically at 5 pm IST",
+        technologies: [],
+        status: "LIVE",
+        liveUrl: "https://replit.com/@mailrajeshd1311/ArXivDigest?v=1",
+        githubUrl: null,
+        imageUrl: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+        order: 4,
       }
     ];
 

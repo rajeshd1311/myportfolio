@@ -85,18 +85,20 @@ export default function PersonalProjects() {
                   {project.description}
                 </p>
                 
-                <div className="flex flex-wrap gap-2 mb-4">
-                  {project.technologies.map((tech) => (
-                    <Badge 
-                      key={tech} 
-                      variant="outline"
-                      className="bg-muted text-muted-foreground border-border dark:bg-muted dark:text-muted-foreground dark:border-border"
-                      data-testid={`project-tech-${tech.toLowerCase().replace(/\s+/g, '-')}`}
-                    >
-                      {tech}
-                    </Badge>
-                  ))}
-                </div>
+                {project.technologies.length > 0 && (
+                  <div className="flex flex-wrap gap-2 mb-4">
+                    {project.technologies.map((tech) => (
+                      <Badge 
+                        key={tech} 
+                        variant="outline"
+                        className="bg-muted text-muted-foreground border-border dark:bg-muted dark:text-muted-foreground dark:border-border"
+                        data-testid={`project-tech-${tech.toLowerCase().replace(/\s+/g, '-')}`}
+                      >
+                        {tech}
+                      </Badge>
+                    ))}
+                  </div>
+                )}
                 
                 <div className="flex gap-3">
                   {project.liveUrl && (
