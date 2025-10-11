@@ -14,6 +14,7 @@ The portfolio highlights expertise in AI/ML product development, cross-functiona
   - Links to live Replit workflow
   - Enhanced UI to gracefully handle projects without technology stacks
   - Technologies section conditionally renders only when present
+  - Added comprehensive tech stack: Mastra, OpenAI GPT-4, Inngest, ArXiv API, PostgreSQL, SendGrid, TypeScript
 - **Writing Section Enhancement**: Replaced placeholder articles with real published content
   - Added Medium article: "From Random to Reliable: The Final Step to Actually Trusting AI"
   - Implemented platform badges (Medium/LinkedIn) to distinguish content sources
