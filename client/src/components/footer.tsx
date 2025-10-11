@@ -39,7 +39,7 @@ export default function Footer() {
         </div>
         
         <div className="mt-8 pt-8 border-t border-border dark:border-border text-center text-muted-foreground dark:text-muted-foreground">
-          <p>&copy; 2024 Rajesh Dutta. All rights reserved. | Built with passion for AI and great products.</p>
+          <p>&copy; 2025 Rajesh Dutta. All rights reserved. | Built with passion for AI and great products.</p>
         </div>
       </div>
     </footer>
