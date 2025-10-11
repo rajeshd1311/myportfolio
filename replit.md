@@ -2,9 +2,19 @@
 
 ## Overview
 
-This is a modern portfolio website for an AI Product Manager built with React, TypeScript, Express, and PostgreSQL. The application showcases professional experience through case studies, personal projects, testimonials, and contact functionality. It features a clean, responsive design using shadcn/ui components and Tailwind CSS.
+This is a modern portfolio website for an AI Product Manager built with React, TypeScript, Express, and PostgreSQL. The application showcases professional experience through case studies, personal projects, writing/articles, and contact functionality. It features a clean, responsive design using shadcn/ui components and Tailwind CSS.
 
 The portfolio highlights expertise in AI/ML product development, cross-functional leadership, and data-driven decision making across fintech, healthcare, and e-commerce domains.
+
+## Recent Changes
+
+### January 2025
+- **Writing Section Enhancement**: Replaced placeholder articles with real published content
+  - Added Medium article: "From Random to Reliable: The Final Step to Actually Trusting AI"
+  - Implemented platform badges (Medium/LinkedIn) to distinguish content sources
+  - Added working external links to published articles
+  - Updated Medium profile link to correct handle: @rajeshdutta
+- **Footer Update**: Updated copyright year from 2024 to 2025
 
 ## User Preferences
 
