@@ -125,7 +125,7 @@ export class MemStorage implements IStorage {
         id: "4",
         title: "ArXiv Top25 AI papers Daily Digest",
         description: "Extracts the top 25 AI research papers everyday from ArXiv, one of the leading research portals on AI, Summarizes all the papers in simple to understand, non-technical language, classifies them into themes (e.g. AI in healthcare, AI in NLP, etc.) and triggers a daily mail automatically at 5 pm IST",
-        technologies: [],
+        technologies: ["Mastra", "OpenAI GPT-4", "Inngest", "ArXiv API", "PostgreSQL", "SendGrid", "TypeScript"],
         status: "LIVE",
         liveUrl: "https://replit.com/@mailrajeshd1311/ArXivDigest?v=1",
         githubUrl: null,
