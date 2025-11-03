@@ -39,7 +39,7 @@ export default function HeroSection() {
             <p className="text-lg sm:text-xl text-muted-foreground dark:text-muted-foreground mb-8 leading-relaxed">
               Lead Product Manager with 13+ years of experience specializing in AI-powered platforms and personalization. Currently at Crayon Data, leading cross-functional teams to build AI-driven marketplaces that serve 22mn+ customers and generate $400mn+ incremental value.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 mb-12">
+            <div className="flex flex-col sm:flex-row gap-4">
               <Button
                 onClick={() => scrollToSection("#case-studies")}
                 className="bg-primary text-primary-foreground hover:bg-primary/90 dark:bg-primary dark:text-primary-foreground dark:hover:bg-primary/90 text-base px-8 py-3"
@@ -55,38 +55,6 @@ export default function HeroSection() {
               >
                 Get In Touch
               </Button>
-            </div>
-            
-            {/* Executive Leadership Metrics */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6">
-              <div className="glass-ultra executive-metric leadership-hover p-3 sm:p-4 rounded-lg text-center relative group">
-                <div className="absolute inset-0 bg-gradient-to-r from-blue-500/10 to-cyan-500/10 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                <div className="relative z-10">
-                  <div className="text-2xl sm:text-3xl font-bold executive-text font-display">22M+</div>
-                  <div className="text-xs sm:text-sm text-muted-foreground dark:text-muted-foreground">Customers Served</div>
-                </div>
-              </div>
-              <div className="glass-ultra executive-metric leadership-hover p-3 sm:p-4 rounded-lg text-center relative group">
-                <div className="absolute inset-0 bg-gradient-to-r from-green-500/10 to-emerald-500/10 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                <div className="relative z-10">
-                  <div className="text-2xl sm:text-3xl font-bold executive-text font-display">$400M+</div>
-                  <div className="text-xs sm:text-sm text-muted-foreground dark:text-muted-foreground">Revenue Impact</div>
-                </div>
-              </div>
-              <div className="glass-ultra executive-metric leadership-hover p-3 sm:p-4 rounded-lg text-center relative group">
-                <div className="absolute inset-0 bg-gradient-to-r from-purple-500/10 to-pink-500/10 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                <div className="relative z-10">
-                  <div className="text-2xl sm:text-3xl font-bold executive-text font-display">13+</div>
-                  <div className="text-xs sm:text-sm text-muted-foreground dark:text-muted-foreground">Years Experience</div>
-                </div>
-              </div>
-              <div className="glass-ultra executive-metric leadership-hover p-3 sm:p-4 rounded-lg text-center relative group">
-                <div className="absolute inset-0 bg-gradient-to-r from-orange-500/10 to-red-500/10 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                <div className="relative z-10">
-                  <div className="text-2xl sm:text-3xl font-bold executive-text font-display">45%</div>
-                  <div className="text-xs sm:text-sm text-muted-foreground dark:text-muted-foreground">Time Reduction</div>
-                </div>
-              </div>
             </div>
           </div>
           
