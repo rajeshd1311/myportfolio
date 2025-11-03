@@ -17,6 +17,17 @@ export default function WritingSection() {
       url: "https://medium.com/@rajeshdutta/from-random-to-reliable-the-final-step-to-actually-trusting-ai-00f867a6f4be",
       imageUrl: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
     },
+    {
+      id: "2",
+      title: "Platforms vs Products: Understanding the Key Differences and the Journey to Scale",
+      excerpt: "This article explains the core differences between products (which solve direct user problems as standalone solutions) and platforms (which act as ecosystems enabling interactions among multiple participant groups), highlighting how companies evolve from products to platforms to achieve greater scale and network effects.",
+      category: "Product Strategy",
+      readTime: "7 min",
+      publishDate: "29th Oct, 2025",
+      platform: "Medium",
+      url: "https://medium.com/@rajeshdutta/platforms-vs-products-understanding-the-key-differences-and-the-journey-to-scale-1099459093a6",
+      imageUrl: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+    },
   ];
 
   const getCategoryColor = (category: string) => {
