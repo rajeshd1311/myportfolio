@@ -138,14 +138,12 @@ export default function WritingSection() {
                   </div>
                   
                   <Button
-                    asChild
+                    onClick={() => window.open(article.url, '_blank', 'noopener,noreferrer')}
                     className="w-full bg-primary text-primary-foreground hover:bg-primary/90 dark:bg-primary dark:text-primary-foreground dark:hover:bg-primary/90"
                     data-testid={`article-button-${article.id}`}
                   >
-                    <a href={article.url} target="_blank" rel="noopener noreferrer">
-                      <ExternalLink className="w-4 h-4 mr-2" />
-                      Read on {article.platform}
-                    </a>
+                    <ExternalLink className="w-4 h-4 mr-2" />
+                    Read on {article.platform}
                   </Button>
                 </CardContent>
               </Card>
