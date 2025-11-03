@@ -90,13 +90,13 @@ export class MemStorage implements IStorage {
     const sampleProjects: PersonalProject[] = [
       {
         id: "1",
-        title: "WriteMate AI",
-        description: "AI-powered writing assistant that helps content creators overcome writer's block with contextual suggestions and style adaptation.",
-        technologies: ["GPT-4", "React", "Python"],
+        title: "Networking Ninja",
+        description: "Helps users write compelling posts on LinkedIn to demonstrate their domain authority",
+        technologies: [],
         status: "LIVE",
-        liveUrl: "https://writemate-ai.com",
-        githubUrl: "https://github.com/alexchen/writemate-ai",
-        imageUrl: "https://images.unsplash.com/photo-1455390582262-044cdead277a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+        liveUrl: "https://astra-careers.lovable.app/",
+        githubUrl: "https://github.com/rajeshd1311/astra-careers",
+        imageUrl: "https://images.unsplash.com/photo-1611944212129-29977ae1398c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
         order: 1,
       },
       {
