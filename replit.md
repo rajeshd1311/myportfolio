@@ -13,6 +13,11 @@ The portfolio highlights expertise in AI/ML product development, cross-functiona
   - Removed 4 glass-effect metric cards (22M+ customers, $400M+ revenue, 13+ years, 45% time reduction)
   - Metrics remain in "Impact at Scale" section to avoid duplication
   - Cleaner hero layout with better focus on CTA buttons and profile
+- **Personal Projects Update**: Replaced placeholder with actual projects
+  - Added Networking Ninja: LinkedIn post writing tool to demonstrate domain authority
+    - Live URL: https://astra-careers.lovable.app/
+    - GitHub: https://github.com/rajeshd1311/astra-careers
+    - Technologies placeholder (to be added later)
 - **Personal Projects Addition**: Added ArXiv automation project to portfolio
   - Project: "ArXiv Top25 AI papers Daily Digest" - automated AI research paper summarization
   - Links to live Replit workflow
