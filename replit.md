@@ -30,6 +30,7 @@ The portfolio highlights expertise in AI/ML product development, cross-functiona
   - Implemented platform badges (Medium/LinkedIn) to distinguish content sources
   - Added working external links to published articles
   - Updated Medium profile link to correct handle: @rajeshdutta
+  - Fixed article link functionality using window.open() for better cross-browser compatibility
 - **Footer Update**: Updated copyright year from 2024 to 2025
 
 ## User Preferences
