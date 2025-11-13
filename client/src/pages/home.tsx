@@ -5,7 +5,6 @@ import CaseStudies from "@/components/case-studies";
 import PersonalProjects from "@/components/personal-projects";
 import WritingSection from "@/components/writing-section";
 import AboutSection from "@/components/about-section";
-import Testimonials from "@/components/testimonials";
 import ContactSection from "@/components/contact-section";
 import Footer from "@/components/footer";
 import CaseStudyModal from "@/components/case-study-modal";
@@ -48,7 +47,6 @@ export default function Home() {
         <PersonalProjects />
         <WritingSection />
         <AboutSection />
-        <Testimonials />
         <ContactSection />
       </main>
       

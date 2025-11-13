@@ -9,6 +9,10 @@ The portfolio highlights expertise in AI/ML product development, cross-functiona
 ## Recent Changes
 
 ### January 2025
+- **Testimonials Section Removal**: Removed "What People Say" testimonials section from portfolio
+  - Deleted testimonials.tsx component file
+  - Removed component import and usage from home.tsx
+  - Streamlined portfolio to focus on factual achievements and published work
 - **Experience Timeline Update**: Comprehensive update with complete work history from resume
   - Updated current role: Senior Product Manager at The Cigna Group (July 2025 - Present)
   - Added complete Crayon Data progression: PM → Senior PM → Lead PM (Nov 2019 - June 2025)
