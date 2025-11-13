@@ -28,6 +28,17 @@ export default function WritingSection() {
       url: "https://medium.com/@rajeshdutta/platforms-vs-products-understanding-the-key-differences-and-the-journey-to-scale-1099459093a6",
       imageUrl: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
     },
+    {
+      id: "3",
+      title: "Different Types of Digital Platforms",
+      excerpt: "A mental model to classify platforms by the type of core user problem they solve - handy for understanding how to scale platforms",
+      category: "Product Strategy",
+      readTime: "6 min",
+      publishDate: "5th Nov, 2024",
+      platform: "Medium",
+      url: "https://medium.com/@rajeshdutta/different-types-of-digital-platforms-9b3a54c990f3",
+      imageUrl: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+    },
   ];
 
   const getCategoryColor = (category: string) => {

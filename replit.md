@@ -39,6 +39,7 @@ The portfolio highlights expertise in AI/ML product development, cross-functiona
 - **Writing Section Enhancement**: Replaced placeholder articles with real published content
   - Added Medium article: "From Random to Reliable: The Final Step to Actually Trusting AI" (Sep 14, 2025)
   - Added Medium article: "Platforms vs Products: Understanding the Key Differences and the Journey to Scale" (Oct 29, 2025)
+  - Added Medium article: "Different Types of Digital Platforms" (Nov 5, 2024)
   - Implemented platform badges (Medium/LinkedIn) to distinguish content sources
   - Added working external links to published articles
   - Updated Medium profile link to correct handle: @rajeshdutta
