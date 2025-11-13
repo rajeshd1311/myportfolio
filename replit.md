@@ -9,6 +9,11 @@ The portfolio highlights expertise in AI/ML product development, cross-functiona
 ## Recent Changes
 
 ### January 2025
+- **Impact Metrics Animation Enhancement**: Improved the Impact at Scale section counter animations
+  - Reduced animation duration from 2.5s to 1.5s for faster, snappier feel
+  - Synchronized all four metric counters to start and complete simultaneously
+  - Added color transition: counters change from purple to dark green when reaching final values
+  - Color change provides clear visual feedback that metrics have completed
 - **Case Studies Update**: Updated first case study with actual project from Crayon Data
   - Replaced "AI-Powered Fraud Detection Platform" with "Offer Data Processing Agent"
   - Category: e-commerce, Timeframe: 2024

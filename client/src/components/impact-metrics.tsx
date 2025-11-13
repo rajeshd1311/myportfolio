@@ -19,32 +19,67 @@ function AnimatedCounter({
 }) {
   const [count, setCount] = useState(0);
   const [hasCompleted, setHasCompleted] = useState(false);
+  const [hasStarted, setHasStarted] = useState(false);
 
   useEffect(() => {
-    if (!isVisible) return;
+    if (!isVisible) {
+      // Reset when not visible
+      setCount(0);
+      setHasCompleted(false);
+      setHasStarted(false);
+      return;
+    }
 
-    let startTime: number;
-    const animate = (currentTime: number) => {
-      if (!startTime) startTime = currentTime;
-      const progress = Math.min((currentTime - startTime) / duration, 1);
+    // Ensure we start fresh
+    setCount(0);
+    setHasCompleted(false);
+    setHasStarted(false);
+
+    // Small delay to ensure initial purple state is visible
+    const initialDelay = setTimeout(() => {
+      setHasStarted(true);
       
-      const easeOutQuart = 1 - Math.pow(1 - progress, 4);
-      setCount(Math.floor(easeOutQuart * end));
+      let startTime: number;
+      let animationFrameId: number;
+      
+      const animate = (currentTime: number) => {
+        if (!startTime) startTime = currentTime;
+        const progress = Math.min((currentTime - startTime) / duration, 1);
+        
+        const easeOutQuart = 1 - Math.pow(1 - progress, 4);
+        setCount(Math.floor(easeOutQuart * end));
 
-      if (progress < 1) {
-        requestAnimationFrame(animate);
-      } else {
-        setHasCompleted(true);
-        onComplete?.();
-      }
+        if (progress < 1) {
+          animationFrameId = requestAnimationFrame(animate);
+        } else {
+          // Ensure final value is exact
+          setCount(end);
+          setHasCompleted(true);
+          onComplete?.();
+        }
+      };
+
+      animationFrameId = requestAnimationFrame(animate);
+
+      // Cleanup animation frame on unmount
+      return () => {
+        if (animationFrameId) {
+          cancelAnimationFrame(animationFrameId);
+        }
+      };
+    }, 100);
+
+    return () => {
+      clearTimeout(initialDelay);
+      setCount(0);
+      setHasCompleted(false);
+      setHasStarted(false);
     };
-
-    requestAnimationFrame(animate);
   }, [isVisible, end, duration, onComplete]);
 
   return (
-    <div className={`text-6xl font-bold font-display transition-colors duration-500 ${
-      hasCompleted ? 'text-accent dark:text-accent' : 'text-primary dark:text-primary'
+    <div className={`text-6xl font-bold font-display transition-colors duration-300 ${
+      hasCompleted ? 'text-green-600 dark:text-green-400' : 'text-primary dark:text-primary'
     }`}>
       {prefix}{count.toLocaleString()}{suffix}
     </div>
