@@ -2,32 +2,23 @@ import { useState, useEffect, useRef } from "react";
 import { TrendingUp, Users, DollarSign, Target } from "lucide-react";
 
 // Animated Counter Component
-function AnimatedCounter({ end, duration = 2000, prefix = "", suffix = "" }: { 
+function AnimatedCounter({ 
+  end, 
+  duration = 2000, 
+  prefix = "", 
+  suffix = "",
+  isVisible,
+  onComplete
+}: { 
   end: number; 
   duration?: number; 
   prefix?: string; 
-  suffix?: string; 
+  suffix?: string;
+  isVisible: boolean;
+  onComplete?: () => void;
 }) {
   const [count, setCount] = useState(0);
-  const [isVisible, setIsVisible] = useState(false);
-  const counterRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting && !isVisible) {
-          setIsVisible(true);
-        }
-      },
-      { threshold: 0.3 }
-    );
-
-    if (counterRef.current) {
-      observer.observe(counterRef.current);
-    }
-
-    return () => observer.disconnect();
-  }, [isVisible]);
+  const [hasCompleted, setHasCompleted] = useState(false);
 
   useEffect(() => {
     if (!isVisible) return;
@@ -42,14 +33,19 @@ function AnimatedCounter({ end, duration = 2000, prefix = "", suffix = "" }: {
 
       if (progress < 1) {
         requestAnimationFrame(animate);
+      } else {
+        setHasCompleted(true);
+        onComplete?.();
       }
     };
 
     requestAnimationFrame(animate);
-  }, [isVisible, end, duration]);
+  }, [isVisible, end, duration, onComplete]);
 
   return (
-    <div ref={counterRef} className="text-6xl font-bold font-display">
+    <div className={`text-6xl font-bold font-display transition-colors duration-500 ${
+      hasCompleted ? 'text-accent dark:text-accent' : 'text-primary dark:text-primary'
+    }`}>
       {prefix}{count.toLocaleString()}{suffix}
     </div>
   );
@@ -57,6 +53,7 @@ function AnimatedCounter({ end, duration = 2000, prefix = "", suffix = "" }: {
 
 export default function ImpactMetrics() {
   const [isVisible, setIsVisible] = useState(false);
+  const sectionRef = useRef<HTMLDivElement>(null);
 
   const metrics = [
     { 
@@ -98,12 +95,24 @@ export default function ImpactMetrics() {
   ];
 
   useEffect(() => {
-    const timer = setTimeout(() => setIsVisible(true), 200);
-    return () => clearTimeout(timer);
-  }, []);
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting && !isVisible) {
+          setIsVisible(true);
+        }
+      },
+      { threshold: 0.3 }
+    );
+
+    if (sectionRef.current) {
+      observer.observe(sectionRef.current);
+    }
+
+    return () => observer.disconnect();
+  }, [isVisible]);
 
   return (
-    <section className="py-20 bg-gradient-to-br from-background via-muted/30 to-background dark:from-background dark:via-muted/30 dark:to-background relative overflow-hidden">
+    <section ref={sectionRef} className="py-20 bg-gradient-to-br from-background via-muted/30 to-background dark:from-background dark:via-muted/30 dark:to-background relative overflow-hidden">
       {/* Background decorative elements */}
       <div className="absolute inset-0">
         <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-primary/5 rounded-full blur-3xl"></div>
@@ -143,14 +152,13 @@ export default function ImpactMetrics() {
                   
                   {/* Value with animated counter effect */}
                   <div className="text-center relative z-10">
-                    <div className="text-primary dark:text-primary mb-3">
-                      <AnimatedCounter 
-                        end={metric.animatedValue.end}
-                        prefix={metric.animatedValue.prefix}
-                        suffix={metric.animatedValue.suffix}
-                        duration={2500}
-                      />
-                    </div>
+                    <AnimatedCounter 
+                      end={metric.animatedValue.end}
+                      prefix={metric.animatedValue.prefix}
+                      suffix={metric.animatedValue.suffix}
+                      duration={1500}
+                      isVisible={isVisible}
+                    />
                     <div className="text-foreground dark:text-foreground font-semibold mb-2">
                       {metric.label}
                     </div>
