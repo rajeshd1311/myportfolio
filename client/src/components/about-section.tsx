@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Brain, Users, TrendingUp, Rocket, Settings, Handshake, Download } from "lucide-react";
-import resumePdf from "@assets/Resume-Rajesh Dutta_1757300060215.pdf";
+import resumePdf from "@assets/Resume-Rajesh Dutta_1763061251131.pdf";
 
 export default function AboutSection() {
   const coreExpertise = [
@@ -15,31 +15,59 @@ export default function AboutSection() {
 
   const experience = [
     {
+      title: "Senior Product Manager",
+      company: "The Cigna Group",
+      period: "July 2025 - Present",
+      description: "Creating data and AI strategy, consolidating legacy systems into CDP hosting 11mn+ customers and serving 500k campaigns/month with $250mn+/year in communication costs",
+      isActive: true,
+    },
+    {
       title: "Lead Product Manager",
       company: "Crayon Data",
-      period: "2023 - Present",
-      description: "Leading cross-functional teams to build AI-powered platforms, serving 22mn+ customers with $400mn+ incremental value",
-      isActive: true,
+      period: "2023 - June 2025",
+      description: "Led cross-functional teams to build AI-powered marketplace, onboarded 22mn+ customers, generated $400mn incremental spends and $5mn+ revenues annually. Winner of 2x Leap Award",
+      isActive: false,
     },
     {
       title: "Senior Product Manager", 
       company: "Crayon Data",
-      period: "2022 - 2023",
-      description: "Built Gen-AI powered systems reducing data onboarding time by 45% and offer processing by 80%",
+      period: "2021 - 2023",
+      description: "Implemented Gen-AI powered data management system reducing onboarding time by 45%. Delivered self-serve inventory system reducing offer processing by 80%",
       isActive: false,
     },
     {
       title: "Product Manager",
       company: "Crayon Data", 
-      period: "2019 - 2022",
-      description: "Developed AI-driven marketplace and personalization platform with measurable customer engagement improvements",
+      period: "Nov 2019 - 2021",
+      description: "Built AI-driven personalization platform, drove 35% increase in customer engagement through improved user experience",
       isActive: false,
     },
     {
-      title: "Previous Roles",
-      company: "Various Companies",
-      period: "2011 - 2019",
-      description: "8+ years building foundational product management skills across different industries and domains",
+      title: "Consumer Research & Data Analytics Manager",
+      company: "Mintel India",
+      period: "Mar 2018 - Nov 2019",
+      description: "Head of India research division. Established research methodology and analytics framework, reduced research budget by 8%, nominated for MVP award in first year",
+      isActive: false,
+    },
+    {
+      title: "Consumer Insights (FMCG) Manager",
+      company: "Nielsen",
+      period: "June 2016 - July 2017",
+      description: "Account lead for Marico, Johnson & Johnson, Godrej, Adani Group. Won 'Simply Excellent' Award for innovative Saffolalife campaign launch approach",
+      isActive: false,
+    },
+    {
+      title: "Account Manager",
+      company: "Kantar (IMRB)",
+      period: "Mar 2013 - June 2016",
+      description: "Account lead for British American Tobacco. Received accelerated promotion within two years. Led consumer segmentation study, presented findings to CMO in Kenya",
+      isActive: false,
+    },
+    {
+      title: "Associate Consultant",
+      company: "Infosys",
+      period: "Apr 2012 - Jan 2013",
+      description: "Attended training in Oracle Distribution, obtained CGPA of 5 out of 5",
       isActive: false,
     },
   ];
@@ -69,13 +97,13 @@ export default function AboutSection() {
             <h2 className="text-3xl sm:text-4xl font-bold mb-6 font-display dark:text-foreground">About Me</h2>
             <div className="space-y-4 text-muted-foreground dark:text-muted-foreground leading-relaxed">
               <p className="text-sm sm:text-base">
-                I'm a Lead Product Manager with 13+ years of experience specializing in AI-powered platforms and personalization. Throughout my career, I've led cross-functional teams to ship innovative solutions that drive significant business impact and serve millions of customers.
+                I'm a Senior Product Manager with 13+ years of experience specializing in AI-powered platforms and personalization. Throughout my career, I've led cross-functional teams to ship innovative solutions that drive significant business impact and serve millions of customers.
               </p>
               <p className="text-sm sm:text-base">
-                Currently at Crayon Data, I lead the development of AI-driven marketplaces that have generated $400mn+ incremental spends and $5mn+ incremental revenues for banking partners. My approach combines deep technical understanding with user-centric design to create production-grade AI solutions.
+                Currently at The Cigna Group, I'm creating a cohesive data and AI strategy, consolidating legacy systems into a Customer Data Platform hosting 11mn+ customer data and serving 500,000 campaigns per month. Previously at Crayon Data, I built AI-driven marketplaces that generated $400mn+ incremental spends and $5mn+ incremental revenues for banking partners.
               </p>
               <p className="text-sm sm:text-base">
-                My key achievements include serving 22mn+ customers through personalized recommendations, reducing data processing times by 45-80% using Gen-AI, and increasing customer engagement by 35% through improved user experiences.
+                My key achievements include serving 22mn+ customers through personalized recommendations, reducing data processing times by 45-80% using Gen-AI, increasing customer engagement by 35%, and winning two Leap Awards for outstanding execution and customer delight.
               </p>
             </div>
 

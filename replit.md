@@ -9,6 +9,15 @@ The portfolio highlights expertise in AI/ML product development, cross-functiona
 ## Recent Changes
 
 ### January 2025
+- **Experience Timeline Update**: Comprehensive update with complete work history from resume
+  - Updated current role: Senior Product Manager at The Cigna Group (July 2025 - Present)
+  - Added complete Crayon Data progression: PM → Senior PM → Lead PM (Nov 2019 - June 2025)
+  - Added Mintel India: Consumer Research & Data Analytics Manager (Mar 2018 - Nov 2019)
+  - Added Nielsen: Consumer Insights (FMCG) Manager (June 2016 - July 2017)
+  - Added Kantar (IMRB): Account Manager (Mar 2013 - June 2016)
+  - Added Infosys: Associate Consultant (Apr 2012 - Jan 2013)
+  - Updated About Me section to reflect current Cigna role and complete career achievements
+  - Updated resume download to latest version
 - **Impact Metrics Animation Enhancement**: Improved the Impact at Scale section counter animations
   - Reduced animation duration from 2.5s to 1.5s for faster, snappier feel
   - Synchronized all four metric counters to start and complete simultaneously
