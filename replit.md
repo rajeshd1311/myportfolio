@@ -38,6 +38,8 @@ The portfolio highlights expertise in AI/ML product development, cross-functiona
   - Solution: Agentic workflow using GPT-4, Vision AI, OCR for automated data processing
   - Impact: Reduced time to publish offers from ~2 weeks to 1 day
   - Technologies: GPT-4, Vision AI, OCR, FastAPI, PostgreSQL, Vector DB, NLP
+  - Updated case study image with actual workflow diagram showing the data processing pipeline
+  - Technical implementation: Created asset import mapping system to properly serve images through Vite
 - **Hero Section Cleanup**: Removed duplicate floating metric boxes
   - Removed 4 glass-effect metric cards (22M+ customers, $400M+ revenue, 13+ years, 45% time reduction)
   - Metrics remain in "Impact at Scale" section to avoid duplication

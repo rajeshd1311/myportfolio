@@ -5,6 +5,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Shield, Heart, ShoppingCart, Bot } from "lucide-react";
 import type { CaseStudy } from "@shared/schema";
+import { caseStudyImages } from "@/lib/case-study-images";
 
 interface CaseStudiesProps {
   onOpenCaseStudy: (id: string) => void;
@@ -132,7 +133,7 @@ export default function CaseStudies({ onOpenCaseStudy }: CaseStudiesProps) {
 
                 <div className="mb-6">
                   <img 
-                    src={study.imageUrl} 
+                    src={caseStudyImages[study.id] || study.imageUrl} 
                     alt={`${study.title} screenshot`}
                     className="rounded-xl w-full h-40 sm:h-48 object-cover"
                     data-testid={`case-study-image-${study.id}`}

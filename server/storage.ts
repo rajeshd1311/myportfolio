@@ -42,7 +42,7 @@ export class MemStorage implements IStorage {
         solution: "An agentic workflow that ingests data across different formats, cleans and enriches the data to make it ready for AI/ML deployment.",
         impact: "Reduced time to publish offers from ~2 weeks to 1 day.",
         technologies: ["GPT-4", "Vision AI", "OCR", "FastAPI", "PostgreSQL", "Vector DB", "NLP"],
-        imageUrl: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=450",
+        imageUrl: "/attached_assets/offer-data-processing-workflow.png",
         order: 1,
       },
       {
