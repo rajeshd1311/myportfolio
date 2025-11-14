@@ -33,7 +33,7 @@ export default function HeroSection() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="fade-in stagger-1">
             <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold mb-6 font-display leading-tight">
-              Launching and scaling AI products that 
+              Launching and scaling AI platforms that 
               <span className="text-primary dark:text-primary block">solve user pain points</span>
             </h1>
             <p className="text-lg sm:text-xl text-muted-foreground dark:text-muted-foreground mb-8 leading-relaxed">
