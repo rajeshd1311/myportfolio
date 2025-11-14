@@ -37,7 +37,7 @@ export default function HeroSection() {
               <span className="text-primary dark:text-primary block">solve user pain points</span>
             </h1>
             <p className="text-lg sm:text-xl text-muted-foreground dark:text-muted-foreground mb-8 leading-relaxed">
-              Lead Product Manager with 13+ years of experience specializing in AI-powered platforms and personalization. Currently at Crayon Data, leading cross-functional teams to build AI-driven marketplaces that serve 22mn+ customers and generate $400mn+ incremental value.
+              Senior Product Manager with 13+ years of experience, specializing in developing and scaling AI-powered platforms. Currently at Cigna Group, responsible for building the personalization stack and transitioning legacy data into CDP that handles 10mn+ customer data, launches 500k+ campaigns/month, incurring $220mn+ costs/year. Prior experience at Crayon Data, where I led cross-functional teams to build AI-driven marketplaces, serving personalized recommendations to 22mn+ customers and generated $400mn+ incremental spends.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button

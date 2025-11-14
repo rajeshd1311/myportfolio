@@ -9,6 +9,10 @@ The portfolio highlights expertise in AI/ML product development, cross-functiona
 ## Recent Changes
 
 ### January 2025
+- **Hero Section Update**: Updated hero description to reflect current role at Cigna Group
+  - Changed from "Lead Product Manager" to "Senior Product Manager"
+  - Added Cigna Group details: CDP personalization stack, 10mn+ customer data, 500k+ campaigns/month
+  - Moved Crayon Data to prior experience with complete achievement highlights
 - **Testimonials Section Removal**: Removed "What People Say" testimonials section from portfolio
   - Deleted testimonials.tsx component file
   - Removed component import and usage from home.tsx
